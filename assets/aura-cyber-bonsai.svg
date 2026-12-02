@@ -1,0 +1,175 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="264" viewBox="0 0 860 264" role="img" aria-label="Aura Cyber Bonsai and Cyber Cat Companion">
+  <style>
+    .led-blink { animation: blink 1.5s ease-in-out infinite; }
+    .leaf-b0 { animation: sway 4.2s ease-in-out infinite; transform-origin: 290px 190px; }
+    .leaf-b1 { animation: sway 5.0s ease-in-out infinite reverse; transform-origin: 290px 190px; }
+    .leaf-b2 { animation: sway 4.6s ease-in-out infinite; transform-origin: 290px 190px; }
+    .cat-tail { animation: wag 2.6s ease-in-out infinite; transform-origin: 696px 198px; }
+    .cat-eye { animation: catBlink 4.2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    .cat-ear { animation: earTwitch 5.5s ease-in-out infinite; transform-origin: 642px 132px; }
+    .float-zzz { animation: floatUp 3.2s ease-in-out infinite; }
+
+    @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
+    @keyframes sway { 0%, 100% { transform: rotate(-1.2deg); } 50% { transform: rotate(1.4deg); } }
+    @keyframes wag { 0%, 100% { transform: rotate(-8deg); } 50% { transform: rotate(14deg); } }
+    @keyframes catBlink { 0%, 92%, 100% { transform: scaleY(1); } 96% { transform: scaleY(0.12); } }
+    @keyframes earTwitch { 0%, 86%, 100% { transform: rotate(0deg); } 90% { transform: rotate(-9deg); } 94% { transform: rotate(3deg); } }
+    @keyframes floatUp { 0% { opacity: 0; transform: translateY(6px); } 35%, 75% { opacity: 0.95; transform: translateY(-4px); } 100% { opacity: 0; transform: translateY(-12px); } }
+  </style>
+
+  <defs>
+    <linearGradient id="bgBonsai" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d0b18"/>
+      <stop offset="55%" stop-color="#130f26"/>
+      <stop offset="100%" stop-color="#0b0915"/>
+    </linearGradient>
+    <linearGradient id="strokeBonsai" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f694ff" stop-opacity="0.65"/>
+      <stop offset="50%" stop-color="#a277ff" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#61ffca" stop-opacity="0.65"/>
+    </linearGradient>
+    <linearGradient id="trunkGrad" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3c2666"/>
+      <stop offset="55%" stop-color="#7c4dff"/>
+      <stop offset="100%" stop-color="#a277ff"/>
+    </linearGradient>
+    <radialGradient id="moonHalo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f694ff" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#a277ff" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0d0b18" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3.2" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+
+  <!-- Outer Card -->
+  <rect x="1" y="1" width="858" height="262" rx="16" fill="url(#bgBonsai)" stroke="url(#strokeBonsai)" stroke-width="1.5"/>
+
+  <!-- Top Bar -->
+  <rect x="18" y="14" width="824" height="34" rx="8" fill="#151128" stroke="#2a2248"/>
+  <circle cx="36" cy="31" r="4" fill="#f694ff" class="led-blink" filter="url(#softGlow)"/>
+  <text x="50" y="35" fill="#edecee" font-family="JetBrains Mono, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="0.8">AURA GIT BONSAI &amp; CYBER-NEKO <tspan fill="#6d688a">//</tspan> <tspan fill="#f694ff">LIVING REPO ECOSYSTEM</tspan></text>
+  <text x="826" y="35" text-anchor="end" fill="#61ffca" font-family="JetBrains Mono, Consolas, monospace" font-size="10.5" font-weight="700">STAGE: FULL BLOOM LV.99</text>
+
+  <!-- LEFT PANEL: CYBER GIT BONSAI -->
+  <rect x="18" y="58" width="516" height="190" rx="12" fill="#110d20" stroke="#282046"/>
+  <!-- Glowing Cyber Moon behind Bonsai -->
+  <circle cx="295" cy="130" r="78" fill="url(#moonHalo)"/>
+  <circle cx="295" cy="130" r="46" fill="none" stroke="#a277ff" stroke-width="1" stroke-dasharray="4 6" opacity="0.35"/>
+
+  <!-- Subtle Horizon Grid -->
+  <line x1="36" y1="224" x2="516" y2="224" stroke="#2e2550" stroke-width="1.2"/>
+  <line x1="90" y1="234" x2="462" y2="234" stroke="#211a3d" stroke-width="1"/>
+
+  <!-- Cyber Bonsai Trunk & Branches -->
+  <g fill="none" stroke="url(#trunkGrad)" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 284 202 C 280 184, 256 178, 264 158 C 272 140, 304 140, 316 116" stroke-width="11"/>
+    <path d="M 264 166 C 242 162, 224 152, 206 134" stroke-width="6.5"/>
+    <path d="M 276 146 C 266 130, 260 116, 258 106" stroke-width="5.5"/>
+    <path d="M 304 132 C 334 128, 358 124, 382 116" stroke-width="6"/>
+    <path d="M 228 152 C 206 156, 192 152, 180 146" stroke-width="4"/>
+    <path d="M 316 140 C 334 144, 344 142, 354 138" stroke-width="4"/>
+  </g>
+  <!-- Fiber-optic neon core vein inside trunk -->
+  <path d="M 284 200 C 280 184, 256 178, 264 158 C 272 140, 304 140, 316 116" fill="none" stroke="#61ffca" stroke-width="1.5" stroke-dasharray="5 5" opacity="0.75"/>
+
+  <!-- Glowing Canopy Clusters -->
+  <g>
+    <ellipse cx="210" cy="128" rx="34" ry="18" fill="#2b174d" stroke="#a277ff" stroke-width="1.5" opacity="0.92" class="leaf-b0"/>
+    <circle cx="198.1" cy="125" r="2.2" fill="#a277ff" filter="url(#softGlow)"/>
+    <circle cx="220.9" cy="130" r="1.8" fill="#ffca85" opacity="0.85"/>
+    <ellipse cx="258" cy="102" rx="42" ry="22" fill="#381759" stroke="#f694ff" stroke-width="1.5" opacity="0.92" class="leaf-b1"/>
+    <circle cx="243.3" cy="99" r="2.2" fill="#f694ff" filter="url(#softGlow)"/>
+    <circle cx="271.4" cy="104" r="1.8" fill="#ffca85" opacity="0.85"/>
+    <ellipse cx="322" cy="92" rx="46" ry="23" fill="#173c42" stroke="#61ffca" stroke-width="1.5" opacity="0.92" class="leaf-b2"/>
+    <circle cx="305.9" cy="89" r="2.2" fill="#61ffca" filter="url(#softGlow)"/>
+    <circle cx="336.7" cy="94" r="1.8" fill="#ffca85" opacity="0.85"/>
+    <ellipse cx="386" cy="114" rx="38" ry="19" fill="#381759" stroke="#f694ff" stroke-width="1.5" opacity="0.92" class="leaf-b0"/>
+    <circle cx="372.7" cy="111" r="2.2" fill="#f694ff" filter="url(#softGlow)"/>
+    <circle cx="398.2" cy="116" r="1.8" fill="#ffca85" opacity="0.85"/>
+    <ellipse cx="282" cy="134" rx="36" ry="17" fill="#173c42" stroke="#61ffca" stroke-width="1.5" opacity="0.92" class="leaf-b1"/>
+    <circle cx="269.4" cy="131" r="2.2" fill="#61ffca" filter="url(#softGlow)"/>
+    <circle cx="293.5" cy="136" r="1.8" fill="#ffca85" opacity="0.85"/>
+    <ellipse cx="352" cy="138" rx="30" ry="15" fill="#2b174d" stroke="#a277ff" stroke-width="1.5" opacity="0.92" class="leaf-b2"/>
+    <circle cx="341.5" cy="135" r="2.2" fill="#a277ff" filter="url(#softGlow)"/>
+    <circle cx="361.6" cy="140" r="1.8" fill="#ffca85" opacity="0.85"/>
+    <ellipse cx="178" cy="146" rx="26" ry="13" fill="#173c42" stroke="#61ffca" stroke-width="1.5" opacity="0.92" class="leaf-b0"/>
+    <circle cx="168.9" cy="143" r="2.2" fill="#61ffca" filter="url(#softGlow)"/>
+    <circle cx="186.3" cy="148" r="1.8" fill="#ffca85" opacity="0.85"/>
+  </g>
+
+  <!-- Falling Neon Petals -->
+  <g>
+    <ellipse cx="165" cy="92" rx="3.2" ry="1.8" fill="#f694ff" opacity="0.85"><animateTransform attributeName="transform" type="translate" values="0,0; -14,45; 10,95; -8,135" dur="6.2s" begin="0.0s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.9;0.85;0" dur="6.2s" begin="0.0s" repeatCount="indefinite"/></ellipse>
+    <ellipse cx="230" cy="80" rx="3.2" ry="1.8" fill="#61ffca" opacity="0.85"><animateTransform attributeName="transform" type="translate" values="0,0; -14,45; 10,95; -8,135" dur="7.4s" begin="-1.8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.9;0.85;0" dur="7.4s" begin="-1.8s" repeatCount="indefinite"/></ellipse>
+    <ellipse cx="310" cy="96" rx="3.2" ry="1.8" fill="#f694ff" opacity="0.85"><animateTransform attributeName="transform" type="translate" values="0,0; -14,45; 10,95; -8,135" dur="6.8s" begin="-3.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.9;0.85;0" dur="6.8s" begin="-3.2s" repeatCount="indefinite"/></ellipse>
+    <ellipse cx="375" cy="86" rx="3.2" ry="1.8" fill="#a277ff" opacity="0.85"><animateTransform attributeName="transform" type="translate" values="0,0; -14,45; 10,95; -8,135" dur="7.8s" begin="-0.9s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.9;0.85;0" dur="7.8s" begin="-0.9s" repeatCount="indefinite"/></ellipse>
+    <ellipse cx="205" cy="110" rx="3.2" ry="1.8" fill="#61ffca" opacity="0.85"><animateTransform attributeName="transform" type="translate" values="0,0; -14,45; 10,95; -8,135" dur="6.5s" begin="-4.1s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.9;0.85;0" dur="6.5s" begin="-4.1s" repeatCount="indefinite"/></ellipse>
+    <ellipse cx="285" cy="76" rx="3.2" ry="1.8" fill="#f694ff" opacity="0.85"><animateTransform attributeName="transform" type="translate" values="0,0; -14,45; 10,95; -8,135" dur="7.1s" begin="-2.5s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.9;0.85;0" dur="7.1s" begin="-2.5s" repeatCount="indefinite"/></ellipse>
+    <ellipse cx="345" cy="108" rx="3.2" ry="1.8" fill="#61ffca" opacity="0.85"><animateTransform attributeName="transform" type="translate" values="0,0; -14,45; 10,95; -8,135" dur="6.9s" begin="-5.0s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.9;0.85;0" dur="6.9s" begin="-5.0s" repeatCount="indefinite"/></ellipse>
+    <ellipse cx="410" cy="98" rx="3.2" ry="1.8" fill="#f694ff" opacity="0.85"><animateTransform attributeName="transform" type="translate" values="0,0; -14,45; 10,95; -8,135" dur="7.5s" begin="-1.4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.9;0.85;0" dur="7.5s" begin="-1.4s" repeatCount="indefinite"/></ellipse>
+  </g>
+
+  <!-- Obsidian Cyber Bonsai Pot -->
+  <polygon points="228,200 342,200 328,224 242,224" fill="#18132e" stroke="#a277ff" stroke-width="1.6"/>
+  <rect x="222" y="195" width="126" height="7" rx="3" fill="#231b42" stroke="#61ffca" stroke-width="1.2"/>
+  <rect x="258" y="209" width="54" height="5" rx="2.5" fill="#61ffca" opacity="0.7" filter="url(#softGlow)"/>
+
+  <!-- Bonsai Telemetry Labels -->
+  <g font-family="JetBrains Mono, Consolas, monospace" font-size="10">
+    <text x="34" y="80" fill="#61ffca" font-weight="700">SPECIES: AURA SAKURA</text>
+    <text x="34" y="96" fill="#8e87b8">COMMITS FED: <tspan fill="#edecee">99+ NODES</tspan></text>
+    <text x="34" y="112" fill="#8e87b8">VITALITY: <tspan fill="#f694ff">100% NEON</tspan></text>
+  </g>
+
+  <!-- RIGHT PANEL: AURA CYBER-CAT COMPANION -->
+  <rect x="546" y="58" width="296" height="190" rx="12" fill="#110d20" stroke="#282046"/>
+  <text x="562" y="78" fill="#edecee" font-family="JetBrains Mono, Consolas, monospace" font-size="10.5" font-weight="700">COMPANION // AURA-NEKO</text>
+  <text x="826" y="78" text-anchor="end" fill="#61ffca" font-family="JetBrains Mono, Consolas, monospace" font-size="10">MOOD: HAPPY</text>
+
+  <!-- Floating Status Bubble -->
+  <g class="float-zzz">
+    <rect x="708" y="94" width="114" height="22" rx="6" fill="#191432" stroke="#61ffca" stroke-width="1"/>
+    <text x="765" y="109" text-anchor="middle" fill="#61ffca" font-family="JetBrains Mono, Consolas, monospace" font-size="9.5" font-weight="700">CI: ALL GREEN ⚡</text>
+  </g>
+
+  <!-- Cyber-Cat Sitting Silhouette -->
+  <!-- Animated Wagging Neon Tail -->
+  <path d="M 696 198 C 728 196, 742 174, 730 156 C 723 146, 738 140, 746 148" fill="none" stroke="#a277ff" stroke-width="7" stroke-linecap="round" class="cat-tail"/>
+  <path d="M 696 198 C 728 196, 742 174, 730 156 C 723 146, 738 140, 746 148" fill="none" stroke="#f694ff" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 5" class="cat-tail"/>
+
+  <!-- Cat Body -->
+  <ellipse cx="662" cy="186" rx="34" ry="30" fill="#191433" stroke="#a277ff" stroke-width="1.8"/>
+  <!-- Glowing Cyber Collar -->
+  <path d="M 638 162 Q 662 172 686 162" fill="none" stroke="#f694ff" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="662" cy="170" r="4" fill="#61ffca" filter="url(#softGlow)"/>
+
+  <!-- Cat Head & Ears -->
+  <polygon points="634,136 640,108 656,126" fill="#191433" stroke="#a277ff" stroke-width="1.8" stroke-linejoin="round" class="cat-ear"/>
+  <polygon points="639,131 642,116 651,126" fill="#f694ff" opacity="0.7" class="cat-ear"/>
+  <polygon points="690,136 684,108 668,126" fill="#191433" stroke="#a277ff" stroke-width="1.8" stroke-linejoin="round"/>
+  <polygon points="685,131 682,116 673,126" fill="#f694ff" opacity="0.7"/>
+  <ellipse cx="662" cy="144" rx="30" ry="24" fill="#191433" stroke="#a277ff" stroke-width="1.8"/>
+
+  <!-- Blinking Neon Mint Eyes -->
+  <g class="cat-eye" filter="url(#softGlow)">
+    <ellipse cx="650" cy="142" rx="5.2" ry="6.2" fill="#61ffca"/>
+    <ellipse cx="674" cy="142" rx="5.2" ry="6.2" fill="#61ffca"/>
+    <ellipse cx="651" cy="142" rx="1.6" ry="4.2" fill="#0d0b18"/>
+    <ellipse cx="675" cy="142" rx="1.6" ry="4.2" fill="#0d0b18"/>
+    <circle cx="648.5" cy="139.5" r="1.4" fill="#ffffff"/>
+    <circle cx="672.5" cy="139.5" r="1.4" fill="#ffffff"/>
+  </g>
+  <!-- Cute Nose & Smile -->
+  <polygon points="659,149 665,149 662,152.5" fill="#f694ff"/>
+  <path d="M 656 154 Q 662 158 668 154" fill="none" stroke="#edecee" stroke-width="1.3" stroke-linecap="round"/>
+
+  <!-- Mini Paws -->
+  <ellipse cx="648" cy="214" rx="9" ry="5" fill="#231c45" stroke="#61ffca" stroke-width="1.2"/>
+  <ellipse cx="676" cy="214" rx="9" ry="5" fill="#231c45" stroke="#61ffca" stroke-width="1.2"/>
+
+  <!-- Companion Footer -->
+  <text x="562" y="236" fill="#8e87b8" font-family="JetBrains Mono, Consolas, monospace" font-size="9.5">&gt; Purring on streak · Zero bugs detected</text>
+</svg>
