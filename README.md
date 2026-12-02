@@ -1,10 +1,10 @@
 <div align="center">
   <!-- 1. ANIME HERO & IDENTITY -->
-  <img width="100%" src="./assets/aura-hero-anime.svg?v=aura9" alt="Quốc Tuấn — Makoto Shinkai x Cyberpunk Tokyo Anime Hero" />
+  <img width="100%" src="./assets/aura-hero-anime.svg?v=aura12" alt="Quốc Tuấn — Makoto Shinkai x Cyberpunk Tokyo Anime Hero" />
 
   <img width="100%" src="./assets/sakura-rain-stream.svg?v=aura10" alt="Falling Sakura Petals" />
 
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=800&color=61FFCA&center=true&vCenter=true&repeat=true&width=780&lines=Building+fast%2C+minimal+%26+thoughtful+digital+products.;Web+%26+Mobile+Engineering+%E2%80%94+React+%C2%B7+Next.js+%C2%B7+React+Native;Backend+%26+AI+Systems+%E2%80%94+Node.js+%C2%B7+FastAPI+%C2%B7+PostgreSQL+%C2%B7+SQLite;Aura+Dark+Aesthetics+%E2%80%94+Clean+Code+%26+High+Performance." alt="Aura Subtitle" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=800&color=61FFCA&center=true&vCenter=true&repeat=true&width=780&lines=Software+Engineering+%E2%80%94+Learning%2C+Building+%26+Growing+Every+Day.;Web+%26+Mobile+Development+%E2%80%94+React+%C2%B7+Next.js+%C2%B7+React+Native;Clean+Fundamentals+%E2%80%94+TypeScript+%C2%B7+JavaScript+%C2%B7+Python+%C2%B7+SQL;Aura+Dark+Aesthetics+%E2%80%94+Simple%2C+Clean+%26+Thoughtful+Code." alt="Aura Subtitle" />
 
   <p>
     <a href="mailto:Tuanisme362004@gmail.com"><img src="https://img.shields.io/badge/EMAIL-TUANISME362004%40GMAIL.COM-151226?style=for-the-badge&logo=gmail&logoColor=61FFCA&labelColor=0D0B18" alt="Email" /></a>
@@ -28,7 +28,7 @@
 
   <br /><br />
 
-  <img width="100%" src="./assets/aura-sakura-sanctuary.svg?v=aura10" alt="Sakura Sanctuary — Anime Cyberpunk Night & Tech Stack" />
+  <img width="100%" src="./assets/aura-sakura-sanctuary.svg?v=aura12" alt="Sakura Sanctuary — Anime Cyberpunk Night & Tech Stack" />
 
   <br /><br />
 
@@ -45,7 +45,7 @@
 
   <!-- 4. SINGULARITY & CYBER-VIPER FINALE -->
   <a href="https://quoctuan364.github.io/quoctuan364/" title="Aura Singularity — Click to Launch Interactive Playground">
-    <img width="100%" src="./assets/aura-blackhole-horizon.svg?v=aura6" alt="Aura Singularity — Event Horizon" />
+    <img width="100%" src="./assets/aura-blackhole-horizon.svg?v=aura12" alt="Aura Singularity — Event Horizon" />
   </a>
 
   <br /><br />

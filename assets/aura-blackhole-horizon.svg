@@ -263,7 +263,7 @@
 
     <g transform="translate(28, 308)">
       <text x="0" y="-14" fill="#edecee" font-size="20" font-weight="700" letter-spacing="0.4" class="sans">Interactive Playground</text>
-      <text x="0" y="6" fill="#9c93ba" font-size="11.5" letter-spacing="1.4" class="mono">DODGE BUGS · SYNTH PIANO · NEON SNAKE · FULLSTACK LAB</text>
+      <text x="0" y="6" fill="#9c93ba" font-size="11.5" letter-spacing="1.4" class="mono">DODGE BUGS · SYNTH PIANO · NEON SNAKE · DEV PLAYGROUND</text>
     </g>
 
     <g class="cta-glow" transform="translate(1172, 310)" text-anchor="end">
