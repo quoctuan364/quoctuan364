@@ -1,0 +1,210 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Quantum Neural Ocean — Fullstack &amp; AI Architecture Flow">
+  <style>
+    .wave-float-1 { animation: waveDrift1 7s ease-in-out infinite alternate; }
+    .wave-float-2 { animation: waveDrift2 9s ease-in-out infinite alternate; }
+    .wave-float-3 { animation: waveDrift3 8s ease-in-out infinite alternate; }
+
+    .packet-1 { stroke-dasharray: 85 520; animation: streamRight 4.6s linear infinite; }
+    .packet-2 { stroke-dasharray: 110 640; animation: streamRight 6.2s linear 1.2s infinite; }
+    .packet-3 { stroke-dasharray: 70 480; animation: streamLeft 5.4s linear 0.6s infinite; }
+    .packet-4 { stroke-dasharray: 95 580; animation: streamRight 5.0s linear 2.1s infinite; }
+
+    .node-pulse-1 { animation: nodeRing 3.2s ease-in-out infinite; }
+    .node-pulse-2 { animation: nodeRing 3.8s ease-in-out 0.9s infinite; }
+    .node-pulse-3 { animation: nodeRing 3.5s ease-in-out 1.7s infinite; }
+
+    .spark-up-1 { animation: floatUp 6.5s ease-in-out infinite; }
+    .spark-up-2 { animation: floatUp 8.2s ease-in-out 2.2s infinite; }
+    .spark-up-3 { animation: floatUp 7.1s ease-in-out 4.0s infinite; }
+
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .sans { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; }
+
+    @keyframes waveDrift1 {
+      0% { transform: translateY(-7px); }
+      100% { transform: translateY(8px); }
+    }
+    @keyframes waveDrift2 {
+      0% { transform: translateY(9px); }
+      100% { transform: translateY(-8px); }
+    }
+    @keyframes waveDrift3 {
+      0% { transform: translateY(-5px); }
+      100% { transform: translateY(6px); }
+    }
+    @keyframes streamRight {
+      0% { stroke-dashoffset: 650; }
+      100% { stroke-dashoffset: 0; }
+    }
+    @keyframes streamLeft {
+      0% { stroke-dashoffset: 0; }
+      100% { stroke-dashoffset: 650; }
+    }
+    @keyframes nodeRing {
+      0%, 100% { opacity: 0.35; }
+      50% { opacity: 1; }
+    }
+    @keyframes floatUp {
+      0% { transform: translateY(14px); opacity: 0; }
+      35% { opacity: 0.9; }
+      100% { transform: translateY(-38px); opacity: 0; }
+    }
+  </style>
+
+  <defs>
+    <clipPath id="oceanClip">
+      <rect x="0" y="0" width="1200" height="340" rx="14"/>
+    </clipPath>
+
+    <linearGradient id="oceanBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070511"/>
+      <stop offset="48%" stop-color="#130e29"/>
+      <stop offset="100%" stop-color="#080b18"/>
+    </linearGradient>
+
+    <radialGradient id="glowCenter" cx="50%" cy="52%" r="54%">
+      <stop offset="0%" stop-color="#a277ff" stop-opacity="0.25"/>
+      <stop offset="50%" stop-color="#61ffca" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#070511" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="ribbonMint" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#61ffca" stop-opacity="0.15"/>
+      <stop offset="30%" stop-color="#61ffca" stop-opacity="0.95"/>
+      <stop offset="68%" stop-color="#a277ff" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#f694ff" stop-opacity="0.2"/>
+    </linearGradient>
+
+    <linearGradient id="ribbonViolet" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#a277ff" stop-opacity="0.18"/>
+      <stop offset="35%" stop-color="#f694ff" stop-opacity="0.9"/>
+      <stop offset="72%" stop-color="#61ffca" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#a277ff" stop-opacity="0.15"/>
+    </linearGradient>
+
+    <linearGradient id="ribbonGold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffca85" stop-opacity="0.1"/>
+      <stop offset="45%" stop-color="#ffca85" stop-opacity="0.88"/>
+      <stop offset="80%" stop-color="#f694ff" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#61ffca" stop-opacity="0.15"/>
+    </linearGradient>
+
+    <linearGradient id="ribbonFillA" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#a277ff" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#a277ff" stop-opacity="0.0"/>
+    </linearGradient>
+
+    <linearGradient id="ribbonFillB" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#61ffca" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#61ffca" stop-opacity="0.0"/>
+    </linearGradient>
+
+    <filter id="waveGlow" x="-20%" y="-30%" width="140%" height="160%">
+      <feGaussianBlur stdDeviation="4.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <g clip-path="url(#oceanClip)">
+    <!-- Edge-to-edge background -->
+    <rect x="0" y="0" width="1200" height="340" fill="url(#oceanBg)"/>
+    <rect x="0" y="0" width="1200" height="340" fill="url(#glowCenter)"/>
+
+    <!-- Translucent fluid wave area fills (full-bleed -40..1240) -->
+    <g class="wave-float-1">
+      <path d="M -40 198 C 180 86, 360 278, 600 172 C 840 66, 1020 264, 1240 156 L 1240 350 L -40 350 Z" fill="url(#ribbonFillA)"/>
+    </g>
+    <g class="wave-float-2">
+      <path d="M -40 162 C 210 266, 410 78, 630 186 C 850 294, 1030 98, 1240 196 L 1240 350 L -40 350 Z" fill="url(#ribbonFillB)"/>
+    </g>
+
+    <!-- Multi-layered luminous neural ribbons -->
+    <g class="wave-float-1" fill="none">
+      <path d="M -40 198 C 180 86, 360 278, 600 172 C 840 66, 1020 264, 1240 156" stroke="url(#ribbonMint)" stroke-width="2.6" opacity="0.72"/>
+      <path d="M -40 210 C 180 98, 360 290, 600 184 C 840 78, 1020 276, 1240 168" stroke="url(#ribbonMint)" stroke-width="1.1" opacity="0.35"/>
+      <path d="M -40 198 C 180 86, 360 278, 600 172 C 840 66, 1020 264, 1240 156" stroke="#61ffca" stroke-width="4" stroke-linecap="round" filter="url(#waveGlow)" class="packet-1"/>
+    </g>
+
+    <g class="wave-float-2" fill="none">
+      <path d="M -40 162 C 210 266, 410 78, 630 186 C 850 294, 1030 98, 1240 196" stroke="url(#ribbonViolet)" stroke-width="2.6" opacity="0.78"/>
+      <path d="M -40 150 C 210 254, 410 66, 630 174 C 850 282, 1030 86, 1240 184" stroke="url(#ribbonViolet)" stroke-width="1.1" opacity="0.36"/>
+      <path d="M -40 162 C 210 266, 410 78, 630 186 C 850 294, 1030 98, 1240 196" stroke="#f694ff" stroke-width="4.2" stroke-linecap="round" filter="url(#waveGlow)" class="packet-2"/>
+    </g>
+
+    <g class="wave-float-3" fill="none">
+      <path d="M -40 232 C 240 140, 440 245, 680 142 C 910 42, 1050 230, 1240 128" stroke="url(#ribbonGold)" stroke-width="2" opacity="0.62"/>
+      <path d="M -40 232 C 240 140, 440 245, 680 142 C 910 42, 1050 230, 1240 128" stroke="#ffca85" stroke-width="3.6" stroke-linecap="round" filter="url(#waveGlow)" class="packet-3"/>
+      <path d="M -40 132 C 200 188, 390 105, 610 218 C 820 322, 1010 142, 1240 228" stroke="#a277ff" stroke-width="1.3" opacity="0.45"/>
+      <path d="M -40 132 C 200 188, 390 105, 610 218 C 820 322, 1010 142, 1240 228" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round" filter="url(#waveGlow)" class="packet-4"/>
+    </g>
+
+    <!-- Floating bioluminescent particles -->
+    <g fill="#61ffca">
+      <circle class="spark-up-1" cx="140" cy="240" r="2"/>
+      <circle class="spark-up-2" cx="350" cy="180" r="1.8" fill="#f694ff"/>
+      <circle class="spark-up-3" cx="560" cy="255" r="2.2" fill="#a277ff"/>
+      <circle class="spark-up-1" cx="760" cy="145" r="2" fill="#ffca85"/>
+      <circle class="spark-up-2" cx="940" cy="235" r="1.8"/>
+      <circle class="spark-up-3" cx="1095" cy="165" r="2.1" fill="#f694ff"/>
+    </g>
+
+    <!-- Floating Glassmorphic Architecture Milestones (no rigid grid boxes) -->
+    <!-- Node 1: Frontend -->
+    <g transform="translate(155, 148)">
+      <circle class="node-pulse-1" cx="0" cy="0" r="14" fill="none" stroke="#61ffca" stroke-width="1.5"/>
+      <circle cx="0" cy="0" r="5.5" fill="#61ffca" filter="url(#waveGlow)"/>
+      <text x="0" y="-22" text-anchor="middle" fill="#61ffca" font-size="10.5" font-weight="700" letter-spacing="1.6" class="mono">FRONTEND</text>
+      <text x="0" y="30" text-anchor="middle" fill="#edecee" font-size="13.5" font-weight="600" class="sans">React · Next.js</text>
+    </g>
+
+    <!-- Node 2: Mobile & TypeScript -->
+    <g transform="translate(365, 224)">
+      <circle class="node-pulse-2" cx="0" cy="0" r="13" fill="none" stroke="#a277ff" stroke-width="1.5"/>
+      <circle cx="0" cy="0" r="5" fill="#a277ff" filter="url(#waveGlow)"/>
+      <text x="0" y="-20" text-anchor="middle" fill="#a277ff" font-size="10.5" font-weight="700" letter-spacing="1.6" class="mono">MOBILE · CORE</text>
+      <text x="0" y="28" text-anchor="middle" fill="#edecee" font-size="13.5" font-weight="600" class="sans">TypeScript · RN</text>
+    </g>
+
+    <!-- Node 3: Central Core -->
+    <g transform="translate(600, 174)">
+      <circle class="node-pulse-3" cx="0" cy="0" r="34" fill="#130e29" fill-opacity="0.72" stroke="url(#ribbonMint)" stroke-width="2"/>
+      <circle cx="0" cy="0" r="26" fill="none" stroke="#f694ff" stroke-width="1" stroke-dasharray="6 4" opacity="0.8"/>
+      <text x="0" y="-3" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="800" letter-spacing="1.4" class="mono">CORE</text>
+      <text x="0" y="12" text-anchor="middle" fill="#61ffca" font-size="9.5" font-weight="700" letter-spacing="1.2" class="mono">OS v4</text>
+    </g>
+
+    <!-- Node 4: Backend -->
+    <g transform="translate(835, 134)">
+      <circle class="node-pulse-1" cx="0" cy="0" r="14" fill="none" stroke="#ffca85" stroke-width="1.5"/>
+      <circle cx="0" cy="0" r="5.5" fill="#ffca85" filter="url(#waveGlow)"/>
+      <text x="0" y="-22" text-anchor="middle" fill="#ffca85" font-size="10.5" font-weight="700" letter-spacing="1.6" class="mono">BACKEND API</text>
+      <text x="0" y="30" text-anchor="middle" fill="#edecee" font-size="13.5" font-weight="600" class="sans">Node.js · FastAPI</text>
+    </g>
+
+    <!-- Node 5: AI & Data -->
+    <g transform="translate(1045, 212)">
+      <circle class="node-pulse-2" cx="0" cy="0" r="14" fill="none" stroke="#f694ff" stroke-width="1.5"/>
+      <circle cx="0" cy="0" r="5.5" fill="#f694ff" filter="url(#waveGlow)"/>
+      <text x="0" y="-22" text-anchor="middle" fill="#f694ff" font-size="10.5" font-weight="700" letter-spacing="1.6" class="mono">AI · DATA</text>
+      <text x="0" y="30" text-anchor="middle" fill="#edecee" font-size="13.5" font-weight="600" class="sans">Python · RAG · SQL</text>
+    </g>
+
+    <!-- Edge-to-edge minimal HUD -->
+    <g transform="translate(28, 32)">
+      <text x="0" y="4" fill="#a277ff" font-size="11.5" font-weight="700" letter-spacing="2.2" class="mono">QUANTUM NEURAL OCEAN // FULLSTACK ECOSYSTEM</text>
+    </g>
+    <g transform="translate(1172, 32)" text-anchor="end">
+      <text x="0" y="4" fill="#61ffca" font-size="11" font-weight="700" letter-spacing="1.8" class="mono">REALTIME SYNC · 100% ACTIVE</text>
+    </g>
+
+    <g transform="translate(28, 314)">
+      <text x="0" y="0" fill="#8f86ad" font-size="11" letter-spacing="1.5" class="mono">ARCHITECTURE: END-TO-END PRODUCT ENGINEERING · LOW LATENCY · CLEAN DESIGN</text>
+    </g>
+
+    <line x1="0" y1="1" x2="1200" y2="1" stroke="url(#ribbonMint)" stroke-width="1.4" opacity="0.5"/>
+    <line x1="0" y1="339" x2="1200" y2="339" stroke="url(#ribbonViolet)" stroke-width="1.4" opacity="0.45"/>
+  </g>
+</svg>

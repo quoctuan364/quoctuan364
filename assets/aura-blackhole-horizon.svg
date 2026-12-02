@@ -1,0 +1,277 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Aura Singularity — Event Horizon">
+  <style>
+    .star-a { animation: twinkle 3.6s ease-in-out infinite; }
+    .star-b { animation: twinkle 5.2s ease-in-out 1.4s infinite; }
+    .star-c { animation: twinkle 4.4s ease-in-out 2.5s infinite; }
+
+    .meteor-1 { stroke-dasharray: 110 1200; animation: shoot 5.8s linear infinite; }
+    .meteor-2 { stroke-dasharray: 85 1200; animation: shoot 7.4s linear 2.6s infinite; }
+    .meteor-3 { stroke-dasharray: 95 1200; animation: shoot 9.2s linear 4.8s infinite; }
+
+    .ring-spin-1 { stroke-dasharray: 180 65 90 45 240 80; animation: dashFlow 9s linear infinite; }
+    .ring-spin-2 { stroke-dasharray: 140 50 200 70 110 60; animation: dashFlowRev 13s linear infinite; }
+    .ring-spin-3 { stroke-dasharray: 90 110 160 90; animation: dashFlow 6.5s linear infinite; }
+    .ring-spin-4 { stroke-dasharray: 260 90 120 75; animation: dashFlowRev 16s linear infinite; }
+
+    .halo-pulse { animation: haloBreath 4.5s ease-in-out infinite; transform-origin: 600px 170px; }
+    .nebula-drift { animation: nebulaMove 10s ease-in-out infinite alternate; }
+    .nebula-drift-2 { animation: nebulaMoveRev 12s ease-in-out infinite alternate; }
+
+    .sat-orbit-1 { animation: orbitFloat1 6s ease-in-out infinite; }
+    .sat-orbit-2 { animation: orbitFloat2 7.5s ease-in-out infinite; }
+    .sat-orbit-3 { animation: orbitFloat3 5.2s ease-in-out infinite; }
+
+    .live-dot { animation: pulseDot 1.8s ease-in-out infinite; }
+    .cta-glow { animation: ctaPulse 2.8s ease-in-out infinite; }
+
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .sans { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; }
+
+    @keyframes twinkle { 0%, 100% { opacity: 0.2; } 50% { opacity: 1; } }
+    @keyframes shoot {
+      0% { stroke-dashoffset: 1200; opacity: 0; }
+      8% { opacity: 0.95; }
+      32% { stroke-dashoffset: 0; opacity: 0; }
+      100% { stroke-dashoffset: 0; opacity: 0; }
+    }
+    @keyframes dashFlow {
+      0% { stroke-dashoffset: 0; }
+      100% { stroke-dashoffset: -1200; }
+    }
+    @keyframes dashFlowRev {
+      0% { stroke-dashoffset: 0; }
+      100% { stroke-dashoffset: 1200; }
+    }
+    @keyframes haloBreath {
+      0%, 100% { opacity: 0.78; transform: scale(1); }
+      50% { opacity: 1; transform: scale(1.035); }
+    }
+    @keyframes nebulaMove {
+      0% { transform: translateX(-18px) translateY(0px); opacity: 0.65; }
+      100% { transform: translateX(18px) translateY(-6px); opacity: 0.95; }
+    }
+    @keyframes nebulaMoveRev {
+      0% { transform: translateX(16px) translateY(4px); opacity: 0.55; }
+      100% { transform: translateX(-16px) translateY(-5px); opacity: 0.88; }
+    }
+    @keyframes orbitFloat1 {
+      0%, 100% { transform: translate(0px, 0px); opacity: 0.95; }
+      50% { transform: translate(26px, -10px); opacity: 0.55; }
+    }
+    @keyframes orbitFloat2 {
+      0%, 100% { transform: translate(0px, 0px); opacity: 0.6; }
+      50% { transform: translate(-30px, 12px); opacity: 1; }
+    }
+    @keyframes orbitFloat3 {
+      0%, 100% { transform: translate(0px, 0px); opacity: 0.85; }
+      50% { transform: translate(18px, 8px); opacity: 0.45; }
+    }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.3; }
+    }
+    @keyframes ctaPulse {
+      0%, 100% { opacity: 0.78; }
+      50% { opacity: 1; }
+    }
+  </style>
+
+  <defs>
+    <clipPath id="frameClip">
+      <rect x="0" y="0" width="1200" height="340" rx="14"/>
+    </clipPath>
+
+    <radialGradient id="deepSpace" cx="50%" cy="50%" r="72%">
+      <stop offset="0%" stop-color="#1d1338"/>
+      <stop offset="48%" stop-color="#0e0a1d"/>
+      <stop offset="100%" stop-color="#06050c"/>
+    </radialGradient>
+
+    <radialGradient id="nebulaViolet" cx="28%" cy="46%" r="44%">
+      <stop offset="0%" stop-color="#a277ff" stop-opacity="0.28"/>
+      <stop offset="55%" stop-color="#6b3fa0" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#06050c" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="nebulaMint" cx="76%" cy="56%" r="42%">
+      <stop offset="0%" stop-color="#61ffca" stop-opacity="0.20"/>
+      <stop offset="55%" stop-color="#207a68" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#06050c" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="coreBloom" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.0"/>
+      <stop offset="34%" stop-color="#040308" stop-opacity="1"/>
+      <stop offset="42%" stop-color="#f694ff" stop-opacity="0.88"/>
+      <stop offset="52%" stop-color="#a277ff" stop-opacity="0.52"/>
+      <stop offset="70%" stop-color="#61ffca" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#06050c" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="diskGrad1" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#61ffca" stop-opacity="0.08"/>
+      <stop offset="22%" stop-color="#61ffca" stop-opacity="0.95"/>
+      <stop offset="48%" stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="72%" stop-color="#f694ff" stop-opacity="0.95"/>
+      <stop offset="90%" stop-color="#a277ff" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#a277ff" stop-opacity="0.05"/>
+    </linearGradient>
+
+    <linearGradient id="diskGrad2" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#a277ff" stop-opacity="0.0"/>
+      <stop offset="20%" stop-color="#a277ff" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#ffca85" stop-opacity="0.95"/>
+      <stop offset="80%" stop-color="#61ffca" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#61ffca" stop-opacity="0.0"/>
+    </linearGradient>
+
+    <linearGradient id="lensTopGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#61ffca" stop-opacity="0.25"/>
+      <stop offset="45%" stop-color="#f694ff" stop-opacity="0.95"/>
+      <stop offset="70%" stop-color="#ffca85" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#a277ff" stop-opacity="0.25"/>
+    </linearGradient>
+
+    <linearGradient id="edgeFadeLeft" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#06050c" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#06050c" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="edgeFadeRight" x1="1" y1="0" x2="0" y2="0">
+      <stop offset="0%" stop-color="#06050c" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#06050c" stop-opacity="0"/>
+    </linearGradient>
+
+    <filter id="glowSoft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="glowHeavy" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="14" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <g clip-path="url(#frameClip)">
+    <!-- Full-bleed deep space canvas -->
+    <rect x="0" y="0" width="1200" height="340" fill="url(#deepSpace)"/>
+
+    <!-- Drifting nebula clouds bleeding edge-to-edge -->
+    <g class="nebula-drift">
+      <ellipse cx="320" cy="155" rx="460" ry="180" fill="url(#nebulaViolet)"/>
+    </g>
+    <g class="nebula-drift-2">
+      <ellipse cx="900" cy="195" rx="450" ry="170" fill="url(#nebulaMint)"/>
+    </g>
+
+    <!-- Wide starfield -->
+    <g fill="#ffffff">
+      <circle class="star-a" cx="48" cy="44" r="1.3"/>
+      <circle class="star-b" cx="122" cy="96" r="1.8" fill="#61ffca"/>
+      <circle class="star-c" cx="185" cy="34" r="1.1"/>
+      <circle class="star-a" cx="240" cy="148" r="1.4" fill="#a277ff"/>
+      <circle class="star-b" cx="312" cy="64" r="1.2"/>
+      <circle class="star-c" cx="388" cy="282" r="1.5" fill="#f694ff"/>
+      <circle class="star-a" cx="445" cy="42" r="1.1"/>
+      <circle class="star-b" cx="145" cy="256" r="1.6"/>
+      <circle class="star-c" cx="76" cy="204" r="1.2" fill="#ffca85"/>
+      <circle class="star-a" cx="268" cy="296" r="1.3"/>
+      <circle class="star-b" cx="760" cy="38" r="1.4" fill="#61ffca"/>
+      <circle class="star-c" cx="835" cy="76" r="1.1"/>
+      <circle class="star-a" cx="922" cy="48" r="1.7" fill="#a277ff"/>
+      <circle class="star-b" cx="1015" cy="92" r="1.2"/>
+      <circle class="star-c" cx="1110" cy="46" r="1.6" fill="#ffca85"/>
+      <circle class="star-a" cx="1156" cy="132" r="1.2"/>
+      <circle class="star-b" cx="1084" cy="248" r="1.5" fill="#61ffca"/>
+      <circle class="star-c" cx="964" cy="288" r="1.2"/>
+      <circle class="star-a" cx="842" cy="274" r="1.5" fill="#f694ff"/>
+      <circle class="star-b" cx="1142" cy="296" r="1.1"/>
+    </g>
+
+    <!-- Shooting meteors -->
+    <line class="meteor-1" x1="80" y1="20" x2="480" y2="145" stroke="url(#diskGrad1)" stroke-width="1.6" stroke-linecap="round"/>
+    <line class="meteor-2" x1="1140" y1="32" x2="770" y2="152" stroke="url(#diskGrad2)" stroke-width="1.5" stroke-linecap="round"/>
+    <line class="meteor-3" x1="220" y1="315" x2="540" y2="215" stroke="#61ffca" stroke-width="1.2" stroke-linecap="round" opacity="0.7"/>
+
+    <!-- Outer relativistic light beam spanning 0..1200 -->
+    <g filter="url(#glowHeavy)" opacity="0.68">
+      <line x1="-20" y1="170" x2="1220" y2="170" stroke="url(#diskGrad1)" stroke-width="14"/>
+      <line x1="60" y1="170" x2="1140" y2="170" stroke="url(#diskGrad2)" stroke-width="6"/>
+    </g>
+
+    <!-- Gravitational lensing upper & lower arcs (behind event horizon) -->
+    <g class="halo-pulse">
+      <circle cx="600" cy="170" r="172" fill="url(#coreBloom)"/>
+      <path d="M 455 170 A 145 118 0 0 1 745 170" fill="none" stroke="url(#lensTopGrad)" stroke-width="9" filter="url(#glowSoft)" opacity="0.9"/>
+      <path d="M 476 170 A 124 98 0 0 1 724 170" fill="none" stroke="#ffffff" stroke-width="2.2" opacity="0.72"/>
+      <path d="M 484 170 A 116 86 0 0 0 716 170" fill="none" stroke="url(#lensTopGrad)" stroke-width="5.5" filter="url(#glowSoft)" opacity="0.72"/>
+    </g>
+
+    <!-- Back half of accretion disk -->
+    <g transform="rotate(-7 600 170)">
+      <ellipse cx="600" cy="170" rx="540" ry="62" fill="none" stroke="url(#diskGrad2)" stroke-width="2.2" opacity="0.45" class="ring-spin-4"/>
+      <ellipse cx="600" cy="170" rx="445" ry="48" fill="none" stroke="url(#diskGrad1)" stroke-width="3.5" opacity="0.65" class="ring-spin-2"/>
+      <ellipse cx="600" cy="170" rx="330" ry="34" fill="none" stroke="url(#diskGrad2)" stroke-width="5" opacity="0.82" class="ring-spin-1"/>
+    </g>
+
+    <!-- Event Horizon Obsidian Singularity Core -->
+    <circle cx="600" cy="170" r="74" fill="#030208"/>
+    <circle cx="600" cy="170" r="76" fill="none" stroke="#f694ff" stroke-width="2.5" filter="url(#glowSoft)" opacity="0.9"/>
+    <circle cx="600" cy="170" r="72" fill="none" stroke="#ffffff" stroke-width="1" opacity="0.65"/>
+
+    <!-- Front half of accretion disk (bright foreground plasma streams) -->
+    <g transform="rotate(-7 600 170)">
+      <path d="M 60 170 A 540 62 0 0 0 1140 170" fill="none" stroke="url(#diskGrad1)" stroke-width="4.5" filter="url(#glowSoft)" class="ring-spin-1"/>
+      <path d="M 155 170 A 445 48 0 0 0 1045 170" fill="none" stroke="url(#diskGrad2)" stroke-width="6.5" filter="url(#glowSoft)" class="ring-spin-2"/>
+      <path d="M 270 170 A 330 34 0 0 0 930 170" fill="none" stroke="#ffffff" stroke-width="2.6" opacity="0.92" class="ring-spin-3"/>
+      <path d="M 355 170 A 245 24 0 0 0 845 170" fill="none" stroke="#61ffca" stroke-width="3.2" filter="url(#glowSoft)" class="ring-spin-1"/>
+    </g>
+
+    <!-- Orbiting photon probes -->
+    <g class="sat-orbit-1" filter="url(#glowSoft)">
+      <circle cx="290" cy="128" r="4.2" fill="#61ffca"/>
+      <circle cx="290" cy="128" r="10" fill="none" stroke="#61ffca" stroke-width="1" opacity="0.5"/>
+    </g>
+    <g class="sat-orbit-2" filter="url(#glowSoft)">
+      <circle cx="910" cy="212" r="4.8" fill="#f694ff"/>
+      <circle cx="910" cy="212" r="12" fill="none" stroke="#f694ff" stroke-width="1" opacity="0.45"/>
+    </g>
+    <g class="sat-orbit-3" filter="url(#glowSoft)">
+      <circle cx="770" cy="96" r="3.4" fill="#ffca85"/>
+    </g>
+
+    <!-- Subtle edge vignettes so HUD text is razor sharp -->
+    <rect x="0" y="0" width="240" height="340" fill="url(#edgeFadeLeft)"/>
+    <rect x="960" y="0" width="240" height="340" fill="url(#edgeFadeRight)"/>
+
+    <!-- Minimal floating edge-to-edge HUD (no inner cards/boxes) -->
+    <g transform="translate(28, 32)">
+      <circle class="live-dot" cx="6" cy="0" r="4" fill="#61ffca"/>
+      <text x="18" y="4" fill="#e9e4ff" font-size="11.5" font-weight="700" letter-spacing="2.2" class="mono">AURA SINGULARITY // EVENT HORIZON</text>
+    </g>
+
+    <g transform="translate(1172, 32)" text-anchor="end">
+      <text x="0" y="4" fill="#a277ff" font-size="11" font-weight="600" letter-spacing="1.8" class="mono">QUOCTUAN364 · LIVE ENGINE</text>
+    </g>
+
+    <g transform="translate(28, 308)">
+      <text x="0" y="-14" fill="#edecee" font-size="20" font-weight="700" letter-spacing="0.4" class="sans">Interactive Playground</text>
+      <text x="0" y="6" fill="#9c93ba" font-size="11.5" letter-spacing="1.4" class="mono">DODGE BUGS · SYNTH PIANO · NEON SNAKE · FULLSTACK LAB</text>
+    </g>
+
+    <g class="cta-glow" transform="translate(1172, 310)" text-anchor="end">
+      <text x="0" y="0" fill="#61ffca" font-size="12" font-weight="700" letter-spacing="1.8" class="mono">CLICK ANYWHERE TO LAUNCH PLAYGROUND ↗</text>
+    </g>
+
+    <!-- Hairline luminous top & bottom cinema edge -->
+    <line x1="0" y1="1" x2="1200" y2="1" stroke="url(#diskGrad1)" stroke-width="1.5" opacity="0.55"/>
+    <line x1="0" y1="339" x2="1200" y2="339" stroke="url(#diskGrad2)" stroke-width="1.5" opacity="0.45"/>
+  </g>
+</svg>

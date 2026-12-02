@@ -1,0 +1,253 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Cyber Horizon — Hyperspeed Synthwave Grid">
+  <style>
+    .star-twinkle { animation: twinkle 4s ease-in-out infinite; }
+    .star-twinkle-2 { animation: twinkle 5.4s ease-in-out 1.8s infinite; }
+
+    .aurora-a { animation: auroraFlow 9s ease-in-out infinite alternate; }
+    .aurora-b { animation: auroraFlowRev 11s ease-in-out infinite alternate; }
+    .sun-glow { animation: sunPulse 4.2s ease-in-out infinite; transform-origin: 600px 185px; }
+
+    /* Infinite scrolling perspective grid lines */
+    .h-line-1 { animation: gridRush 2.4s cubic-bezier(0.55, 0.06, 0.85, 0.45) infinite; }
+    .h-line-2 { animation: gridRush 2.4s cubic-bezier(0.55, 0.06, 0.85, 0.45) -0.4s infinite; }
+    .h-line-3 { animation: gridRush 2.4s cubic-bezier(0.55, 0.06, 0.85, 0.45) -0.8s infinite; }
+    .h-line-4 { animation: gridRush 2.4s cubic-bezier(0.55, 0.06, 0.85, 0.45) -1.2s infinite; }
+    .h-line-5 { animation: gridRush 2.4s cubic-bezier(0.55, 0.06, 0.85, 0.45) -1.6s infinite; }
+    .h-line-6 { animation: gridRush 2.4s cubic-bezier(0.55, 0.06, 0.85, 0.45) -2.0s infinite; }
+
+    .speed-beam-1 { stroke-dasharray: 55 340; animation: beamRush 1.8s linear infinite; }
+    .speed-beam-2 { stroke-dasharray: 70 360; animation: beamRush 2.2s linear 0.7s infinite; }
+    .speed-beam-3 { stroke-dasharray: 50 320; animation: beamRush 1.5s linear 1.1s infinite; }
+
+    .eq-1 { animation: eqPulse 0.75s ease-in-out infinite alternate; transform-origin: 0px 186px; }
+    .eq-2 { animation: eqPulse 0.58s ease-in-out 0.15s infinite alternate; transform-origin: 0px 186px; }
+    .eq-3 { animation: eqPulse 0.92s ease-in-out 0.3s infinite alternate; transform-origin: 0px 186px; }
+    .eq-4 { animation: eqPulse 0.66s ease-in-out 0.45s infinite alternate; transform-origin: 0px 186px; }
+
+    .cursor-blink { animation: blink 1s step-end infinite; }
+
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .sans { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; }
+
+    @keyframes twinkle { 0%, 100% { opacity: 0.25; } 50% { opacity: 0.95; } }
+    @keyframes auroraFlow {
+      0% { transform: translateX(-24px); opacity: 0.5; }
+      100% { transform: translateX(24px); opacity: 0.88; }
+    }
+    @keyframes auroraFlowRev {
+      0% { transform: translateX(22px); opacity: 0.45; }
+      100% { transform: translateX(-22px); opacity: 0.82; }
+    }
+    @keyframes sunPulse {
+      0%, 100% { opacity: 0.88; transform: scale(1); }
+      50% { opacity: 1; transform: scale(1.03); }
+    }
+    @keyframes gridRush {
+      0% { transform: translateY(0px); opacity: 0.08; }
+      25% { opacity: 0.65; }
+      85% { opacity: 0.95; }
+      100% { transform: translateY(156px); opacity: 0.15; }
+    }
+    @keyframes beamRush {
+      0% { stroke-dashoffset: 380; }
+      100% { stroke-dashoffset: 0; }
+    }
+    @keyframes eqPulse {
+      0% { transform: scaleY(0.28); }
+      100% { transform: scaleY(1); }
+    }
+    @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
+  </style>
+
+  <defs>
+    <clipPath id="cyberClip">
+      <rect x="0" y="0" width="1200" height="340" rx="14"/>
+    </clipPath>
+
+    <clipPath id="sunSliceClip">
+      <rect x="460" y="42" width="280" height="58"/>
+      <rect x="460" y="105" width="280" height="22"/>
+      <rect x="460" y="132" width="280" height="16"/>
+      <rect x="460" y="153" width="280" height="12"/>
+      <rect x="460" y="170" width="280" height="9"/>
+      <rect x="460" y="183" width="280" height="6"/>
+    </clipPath>
+
+    <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#070511"/>
+      <stop offset="52%" stop-color="#171033"/>
+      <stop offset="100%" stop-color="#301857"/>
+    </linearGradient>
+
+    <linearGradient id="groundGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1c1138"/>
+      <stop offset="32%" stop-color="#0d091d"/>
+      <stop offset="100%" stop-color="#05040b"/>
+    </linearGradient>
+
+    <linearGradient id="sunGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffca85"/>
+      <stop offset="46%" stop-color="#f694ff"/>
+      <stop offset="100%" stop-color="#a277ff"/>
+    </linearGradient>
+
+    <radialGradient id="horizonGlow" cx="50%" cy="55%" r="52%">
+      <stop offset="0%" stop-color="#f694ff" stop-opacity="0.42"/>
+      <stop offset="45%" stop-color="#a277ff" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#070511" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="horizonLineGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#61ffca" stop-opacity="0.1"/>
+      <stop offset="24%" stop-color="#61ffca" stop-opacity="0.95"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="76%" stop-color="#f694ff" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#a277ff" stop-opacity="0.1"/>
+    </linearGradient>
+
+    <linearGradient id="mountainRim" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#61ffca" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#f694ff" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#a277ff" stop-opacity="0.7"/>
+    </linearGradient>
+
+    <linearGradient id="auroraRibbon1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#61ffca" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#61ffca" stop-opacity="0.28"/>
+      <stop offset="65%" stop-color="#a277ff" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#f694ff" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="auroraRibbon2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f694ff" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#f694ff" stop-opacity="0.22"/>
+      <stop offset="70%" stop-color="#61ffca" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#a277ff" stop-opacity="0"/>
+    </linearGradient>
+
+    <filter id="neonBloom" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <g clip-path="url(#cyberClip)">
+    <!-- Sky & Ground -->
+    <rect x="0" y="0" width="1200" height="188" fill="url(#skyGrad)"/>
+    <rect x="0" y="188" width="1200" height="152" fill="url(#groundGrad)"/>
+
+    <!-- Horizon atmospheric glow -->
+    <rect x="0" y="0" width="1200" height="340" fill="url(#horizonGlow)"/>
+
+    <!-- Drifting sky auroras -->
+    <path class="aurora-a" d="M -40 72 Q 260 18, 560 76 T 1240 52 L 1240 120 Q 900 138, 580 105 T -40 122 Z" fill="url(#auroraRibbon1)"/>
+    <path class="aurora-b" d="M -40 108 Q 320 142, 640 86 T 1240 112 L 1240 156 Q 880 124, 540 148 T -40 150 Z" fill="url(#auroraRibbon2)"/>
+
+    <!-- Starfield -->
+    <g fill="#ffffff">
+      <circle class="star-twinkle" cx="62" cy="36" r="1.3"/>
+      <circle class="star-twinkle-2" cx="148" cy="74" r="1.6" fill="#61ffca"/>
+      <circle class="star-twinkle" cx="236" cy="28" r="1.2"/>
+      <circle class="star-twinkle-2" cx="342" cy="64" r="1.4" fill="#a277ff"/>
+      <circle class="star-twinkle" cx="428" cy="40" r="1.1"/>
+      <circle class="star-twinkle-2" cx="786" cy="36" r="1.5" fill="#f694ff"/>
+      <circle class="star-twinkle" cx="876" cy="66" r="1.2"/>
+      <circle class="star-twinkle-2" cx="964" cy="30" r="1.7" fill="#61ffca"/>
+      <circle class="star-twinkle" cx="1062" cy="72" r="1.3"/>
+      <circle class="star-twinkle-2" cx="1146" cy="42" r="1.4" fill="#ffca85"/>
+    </g>
+
+    <!-- Giant Synthwave Aura Sun -->
+    <g class="sun-glow">
+      <circle cx="600" cy="176" r="118" fill="url(#sunGrad)" opacity="0.22" filter="url(#neonBloom)"/>
+      <circle cx="600" cy="176" r="98" fill="url(#sunGrad)" clip-path="url(#sunSliceClip)"/>
+    </g>
+
+    <!-- Distant jagged mountain silhouettes spanning 0..1200 -->
+    <polygon points="-10,188 75,134 155,164 250,112 345,158 430,126 510,174 565,188" fill="#100a24" stroke="url(#mountainRim)" stroke-width="1.3" opacity="0.92"/>
+    <polygon points="635,188 705,168 785,122 872,158 960,108 1055,156 1135,132 1210,188" fill="#100a24" stroke="url(#mountainRim)" stroke-width="1.3" opacity="0.92"/>
+
+    <!-- Subtle inner mountain facets -->
+    <polyline points="250,112 225,188" stroke="#61ffca" stroke-width="0.9" opacity="0.32"/>
+    <polyline points="250,112 292,188" stroke="#a277ff" stroke-width="0.9" opacity="0.28"/>
+    <polyline points="960,108 925,188" stroke="#f694ff" stroke-width="0.9" opacity="0.32"/>
+    <polyline points="960,108 1002,188" stroke="#61ffca" stroke-width="0.9" opacity="0.28"/>
+
+    <!-- Live Horizon Equalizer Spectrum (anchored directly on horizon) -->
+    <g fill="#61ffca" opacity="0.82" filter="url(#neonBloom)">
+      <rect class="eq-1" x="488" y="160" width="4" height="26" rx="2"/>
+      <rect class="eq-2" x="498" y="152" width="4" height="34" rx="2" fill="#a277ff"/>
+      <rect class="eq-3" x="508" y="164" width="4" height="22" rx="2"/>
+      <rect class="eq-4" x="518" y="148" width="4" height="38" rx="2" fill="#f694ff"/>
+      <rect class="eq-1" x="528" y="158" width="4" height="28" rx="2"/>
+
+      <rect class="eq-2" x="668" y="158" width="4" height="28" rx="2"/>
+      <rect class="eq-4" x="678" y="148" width="4" height="38" rx="2" fill="#f694ff"/>
+      <rect class="eq-3" x="688" y="164" width="4" height="22" rx="2"/>
+      <rect class="eq-1" x="698" y="152" width="4" height="34" rx="2" fill="#a277ff"/>
+      <rect class="eq-2" x="708" y="160" width="4" height="26" rx="2"/>
+    </g>
+
+    <!-- 3D Perspective Infinite Grid (vanishing point at 600, 188) -->
+    <g stroke="#a277ff" stroke-width="1.2" opacity="0.58">
+      <!-- Vertical perspective rays -->
+      <line x1="600" y1="188" x2="-360" y2="340"/>
+      <line x1="600" y1="188" x2="-160" y2="340"/>
+      <line x1="600" y1="188" x2="20" y2="340"/>
+      <line x1="600" y1="188" x2="180" y2="340"/>
+      <line x1="600" y1="188" x2="320" y2="340"/>
+      <line x1="600" y1="188" x2="460" y2="340"/>
+      <line x1="600" y1="188" x2="600" y2="340" stroke="#61ffca" stroke-width="1.6" opacity="0.85"/>
+      <line x1="600" y1="188" x2="740" y2="340"/>
+      <line x1="600" y1="188" x2="880" y2="340"/>
+      <line x1="600" y1="188" x2="1020" y2="340"/>
+      <line x1="600" y1="188" x2="1180" y2="340"/>
+      <line x1="600" y1="188" x2="1360" y2="340"/>
+      <line x1="600" y1="188" x2="1560" y2="340"/>
+    </g>
+
+    <!-- Animated horizontal depth grid lines rushing toward viewer -->
+    <g stroke="#61ffca" stroke-width="1.35">
+      <line class="h-line-1" x1="0" y1="188" x2="1200" y2="188"/>
+      <line class="h-line-2" x1="0" y1="188" x2="1200" y2="188"/>
+      <line class="h-line-3" x1="0" y1="188" x2="1200" y2="188"/>
+      <line class="h-line-4" x1="0" y1="188" x2="1200" y2="188"/>
+      <line class="h-line-5" x1="0" y1="188" x2="1200" y2="188"/>
+      <line class="h-line-6" x1="0" y1="188" x2="1200" y2="188"/>
+    </g>
+
+    <!-- Hyperspeed light streaks racing down the highway -->
+    <g filter="url(#neonBloom)">
+      <line class="speed-beam-1" x1="600" y1="188" x2="460" y2="340" stroke="#61ffca" stroke-width="2.6" stroke-linecap="round"/>
+      <line class="speed-beam-2" x1="600" y1="188" x2="740" y2="340" stroke="#f694ff" stroke-width="2.6" stroke-linecap="round"/>
+      <line class="speed-beam-3" x1="600" y1="188" x2="600" y2="340" stroke="#ffca85" stroke-width="2.4" stroke-linecap="round"/>
+    </g>
+
+    <!-- Razor-bright horizon laser line -->
+    <line x1="0" y1="188" x2="1200" y2="188" stroke="url(#horizonLineGrad)" stroke-width="2.5" filter="url(#neonBloom)"/>
+
+    <!-- Floating minimal cinema HUD -->
+    <g transform="translate(28, 32)">
+      <text x="0" y="4" fill="#61ffca" font-size="11.5" font-weight="700" letter-spacing="2.2" class="mono">CYBER HORIZON // 128 BPM SYNTH FLOW</text>
+    </g>
+    <g transform="translate(1172, 32)" text-anchor="end">
+      <text x="0" y="4" fill="#f694ff" font-size="11" font-weight="600" letter-spacing="1.8" class="mono">PALETTE: AURA DARK · 100% FLOW</text>
+    </g>
+
+    <g transform="translate(28, 308)">
+      <text x="0" y="-14" fill="#edecee" font-size="16" font-weight="700" letter-spacing="0.8" class="mono">$ whoami → quoctuan364</text>
+      <text x="0" y="6" fill="#a277ff" font-size="11.5" letter-spacing="1.4" class="mono">$ status --ship  "Fast, minimal &amp; zero-bug systems"</text>
+      <rect class="cursor-blink" x="394" y="-4" width="7" height="12" fill="#61ffca"/>
+    </g>
+
+    <g transform="translate(1172, 310)" text-anchor="end">
+      <text x="0" y="0" fill="#ffca85" font-size="11.5" font-weight="700" letter-spacing="1.8" class="mono">HYPERSPEED MODE // ACTIVE</text>
+    </g>
+
+    <line x1="0" y1="1" x2="1200" y2="1" stroke="url(#horizonLineGrad)" stroke-width="1.4" opacity="0.5"/>
+    <line x1="0" y1="339" x2="1200" y2="339" stroke="url(#horizonLineGrad)" stroke-width="1.4" opacity="0.45"/>
+  </g>
+</svg>

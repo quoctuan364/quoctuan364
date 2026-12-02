@@ -19,16 +19,16 @@
   <br />
 
   <a href="https://quoctuan364.github.io/quoctuan364/" title="Bấm vào để mở sân chơi tương tác thực tế (Trỏ chuột né Bug, Đánh đàn Piano, Chơi Rắn Săn Mồi)">
-    <img width="100%" src="./assets/aura-holodeck.svg?v=aura5" alt="Interactive Aura Holo-Deck — Click to Play Live" />
+    <img width="100%" src="./assets/aura-blackhole-horizon.svg?v=aura6" alt="Aura Singularity — Event Horizon (Click to Launch Interactive Playground)" />
   </a>
 
   <br /><br />
 
-  <img width="100%" src="./assets/cyber-radar.svg?v=aura4" alt="Aura Cyber Radar, Live Audio Spectrum & Terminal Deck" />
+  <img width="100%" src="./assets/aura-synthwave-highway.svg?v=aura6" alt="Cyber Horizon — Hyperspeed Synthwave Grid & Live Spectrum" />
 
   <br /><br />
 
-  <img width="100%" src="./assets/aura-constellation.svg?v=aura4" alt="Aura Neural Tech Constellation" />
+  <img width="100%" src="./assets/aura-quantum-wave.svg?v=aura6" alt="Quantum Neural Ocean — Fullstack & AI Architecture Flow" />
 
   <br /><br />
 
