@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="20" viewBox="0 0 860 20" role="presentation">
+  <style>
+    .spark { animation: pulse 2.2s ease-in-out infinite; transform-origin: 430px 10px; }
+    @keyframes pulse { 0%, 100% { transform: scale(1); opacity: 0.95; } 50% { transform: scale(1.28); opacity: 0.55; } }
+  </style>
+  <defs>
+    <linearGradient id="divGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0d0b18" stop-opacity="0"/>
+      <stop offset="22%" stop-color="#a277ff" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#61ffca" stop-opacity="0.95"/>
+      <stop offset="78%" stop-color="#f694ff" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#0d0b18" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="divGlow" x="-20%" y="-80%" width="140%" height="260%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+  <rect x="20" y="9.2" width="820" height="1.6" rx="0.8" fill="url(#divGrad)"/>
+  <g class="spark" filter="url(#divGlow)">
+    <polygon points="430,3.5 436.5,10 430,16.5 423.5,10" fill="#61ffca" stroke="#edecee" stroke-width="0.9"/>
+  </g>
+</svg>
