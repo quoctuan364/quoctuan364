@@ -1,5 +1,5 @@
 <div align="center">
-  <img width="100%" src="./assets/studio-scene.svg?v=aura4" alt="Quốc Tuấn — Aura Late Night Coding Studio" />
+  <img width="100%" src="./assets/aura-hero-vision.svg?v=aura8" alt="Quốc Tuấn — VisionOS Liquid-Glass Spatial Hero" />
 
   <br /><br />
 
