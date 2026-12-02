@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="248" viewBox="0 0 860 248" role="img" aria-label="Aura Quantum Profile Telemetry">
+  <style>
+    .ring-cw { animation: spinCW 14s linear infinite; transform-origin: 430px 136px; }
+    .ring-ccw { animation: spinCCW 9s linear infinite; transform-origin: 430px 136px; }
+    .core-pulse { animation: pulse 2.4s ease-in-out infinite; transform-origin: 430px 136px; }
+    .cursor-blink { animation: blink 1s step-end infinite; }
+    .bar-shimmer { animation: shimmer 3.6s ease-in-out infinite; }
+    .led { animation: blink 1.6s ease-in-out infinite; }
+
+    @keyframes spinCW { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes spinCCW { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+    @keyframes pulse { 0%, 100% { transform: scale(1); opacity: 0.95; } 50% { transform: scale(1.07); opacity: 1; } }
+    @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0.15; } }
+    @keyframes shimmer { 0%, 100% { opacity: 0.85; } 50% { opacity: 1; } }
+  </style>
+
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d0b18"/>
+      <stop offset="50%" stop-color="#130f26"/>
+      <stop offset="100%" stop-color="#0b0915"/>
+    </linearGradient>
+    <linearGradient id="frameStroke" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#61ffca" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#a277ff" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#f694ff" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="barMint" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#a277ff"/>
+      <stop offset="100%" stop-color="#61ffca"/>
+    </linearGradient>
+    <linearGradient id="barPurple" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6d28d9"/>
+      <stop offset="100%" stop-color="#a277ff"/>
+    </linearGradient>
+    <linearGradient id="barPink" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#a277ff"/>
+      <stop offset="100%" stop-color="#f694ff"/>
+    </linearGradient>
+    <filter id="neonGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+
+  <!-- Outer Card -->
+  <rect x="1" y="1" width="858" height="246" rx="16" fill="url(#cardBg)" stroke="url(#frameStroke)" stroke-width="1.5"/>
+
+  <!-- Top Bar -->
+  <rect x="18" y="14" width="824" height="34" rx="8" fill="#151128" stroke="#2a2248"/>
+  <circle cx="36" cy="31" r="4" fill="#f694ff"/>
+  <circle cx="50" cy="31" r="4" fill="#ffca85"/>
+  <circle cx="64" cy="31" r="4" fill="#61ffca"/>
+  <text x="82" y="35" fill="#edecee" font-family="JetBrains Mono, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="0.8">AURA TELEMETRY DECK <tspan fill="#6d688a">//</tspan> <tspan fill="#61ffca">quoctuan364.config.ts</tspan></text>
+  <circle cx="728" cy="31" r="3.5" fill="#61ffca" class="led"/>
+  <text x="738" y="35" fill="#61ffca" font-family="JetBrains Mono, Consolas, monospace" font-size="10.5" font-weight="700">SYSTEM ONLINE</text>
+
+  <!-- LEFT PANEL: Syntax-Highlighted Aura Code Bio -->
+  <rect x="18" y="58" width="316" height="172" rx="10" fill="#120e22" stroke="#292147"/>
+  <g font-family="JetBrains Mono, Consolas, monospace" font-size="11">
+    <text x="32" y="80"><tspan fill="#a277ff">const</tspan> <tspan fill="#61ffca" font-weight="700">quocTuan</tspan> <tspan fill="#edecee">= {</tspan></text>
+    <text x="44" y="100"><tspan fill="#8e87b8">role:</tspan> <tspan fill="#ffca85">"Full-Stack &amp; AI Dev"</tspan><tspan fill="#edecee">,</tspan></text>
+    <text x="44" y="120"><tspan fill="#8e87b8">web:</tspan> <tspan fill="#edecee">[</tspan><tspan fill="#61ffca">"Next.js"</tspan><tspan fill="#edecee">, </tspan><tspan fill="#61ffca">"React"</tspan><tspan fill="#edecee">, </tspan><tspan fill="#61ffca">"TS"</tspan><tspan fill="#edecee">],</tspan></text>
+    <text x="44" y="140"><tspan fill="#8e87b8">api:</tspan> <tspan fill="#edecee">[</tspan><tspan fill="#f694ff">"Node.js"</tspan><tspan fill="#edecee">, </tspan><tspan fill="#f694ff">"FastAPI"</tspan><tspan fill="#edecee">],</tspan></text>
+    <text x="44" y="160"><tspan fill="#8e87b8">db:</tspan> <tspan fill="#edecee">[</tspan><tspan fill="#a277ff">"PostgreSQL"</tspan><tspan fill="#edecee">, </tspan><tspan fill="#a277ff">"SQLite"</tspan><tspan fill="#edecee">],</tspan></text>
+    <text x="44" y="180"><tspan fill="#8e87b8">vibe:</tspan> <tspan fill="#61ffca">"Aura Dark · Fast &amp; Clean"</tspan></text>
+    <text x="32" y="200"><tspan fill="#edecee">};</tspan><tspan fill="#61ffca" class="cursor-blink"> ▊</tspan></text>
+    <text x="32" y="220" fill="#5e5780" font-size="9.5">// github.com/quoctuan364</text>
+  </g>
+
+  <!-- CENTER PANEL: Dual Rotating Neon Core -->
+  <rect x="346" y="58" width="168" height="172" rx="10" fill="#120e22" stroke="#292147"/>
+  <text x="430" y="76" text-anchor="middle" fill="#8e87b8" font-family="JetBrains Mono, Consolas, monospace" font-size="9.5" letter-spacing="1.2">NEURAL CORE</text>
+  <g class="ring-cw">
+    <circle cx="430" cy="136" r="46" fill="none" stroke="#a277ff" stroke-width="2.2" stroke-dasharray="52 18 16 14" opacity="0.85"/>
+  </g>
+  <g class="ring-ccw">
+    <circle cx="430" cy="136" r="35" fill="none" stroke="#61ffca" stroke-width="2" stroke-dasharray="34 16 10 12" opacity="0.9"/>
+  </g>
+  <g class="core-pulse" filter="url(#neonGlow)">
+    <circle cx="430" cy="136" r="22" fill="#1a1433" stroke="#f694ff" stroke-width="1.6"/>
+    <text x="430" y="133" text-anchor="middle" fill="#61ffca" font-family="JetBrains Mono, Consolas, monospace" font-size="13" font-weight="800">99+</text>
+    <text x="430" y="146" text-anchor="middle" fill="#edecee" font-family="JetBrains Mono, Consolas, monospace" font-size="8" letter-spacing="0.8">CONTRIBS</text>
+  </g>
+  <text x="430" y="216" text-anchor="middle" fill="#a277ff" font-family="JetBrains Mono, Consolas, monospace" font-size="10" font-weight="700">16★ · 75+ COMMITS</text>
+
+  <!-- RIGHT PANEL: Aura Language Spectrum -->
+  <rect x="526" y="58" width="316" height="172" rx="10" fill="#120e22" stroke="#292147"/>
+  <text x="542" y="78" fill="#edecee" font-family="JetBrains Mono, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.6">LANGUAGE SPECTRUM</text>
+  <text x="826" y="78" text-anchor="end" fill="#61ffca" font-family="JetBrains Mono, Consolas, monospace" font-size="10">LIVE SYNC</text>
+
+  <g font-family="JetBrains Mono, Consolas, monospace" font-size="10.5">
+    <!-- TypeScript -->
+    <text x="542" y="102" fill="#edecee">TypeScript</text>
+    <text x="826" y="102" text-anchor="end" fill="#61ffca" font-weight="700">56.8%</text>
+    <rect x="542" y="108" width="284" height="8" rx="4" fill="#1b1633"/>
+    <rect x="542" y="108" width="161" height="8" rx="4" fill="url(#barMint)" class="bar-shimmer"/>
+
+    <!-- Python -->
+    <text x="542" y="136" fill="#edecee">Python</text>
+    <text x="826" y="136" text-anchor="end" fill="#a277ff" font-weight="700">30.8%</text>
+    <rect x="542" y="142" width="284" height="8" rx="4" fill="#1b1633"/>
+    <rect x="542" y="142" width="88" height="8" rx="4" fill="url(#barPurple)" class="bar-shimmer"/>
+
+    <!-- JavaScript -->
+    <text x="542" y="170" fill="#edecee">JavaScript</text>
+    <text x="826" y="170" text-anchor="end" fill="#f694ff" font-weight="700">7.8%</text>
+    <rect x="542" y="176" width="284" height="8" rx="4" fill="#1b1633"/>
+    <rect x="542" y="176" width="38" height="8" rx="4" fill="url(#barPink)" class="bar-shimmer"/>
+
+    <!-- CSS / HTML / Shell -->
+    <text x="542" y="204" fill="#8e87b8">CSS · HTML · Shell</text>
+    <text x="826" y="204" text-anchor="end" fill="#ffca85" font-weight="700">4.6%</text>
+    <rect x="542" y="210" width="284" height="8" rx="4" fill="#1b1633"/>
+    <rect x="542" y="210" width="22" height="8" rx="4" fill="#ffca85"/>
+  </g>
+</svg>
