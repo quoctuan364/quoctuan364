@@ -44,5 +44,9 @@
 
   <br /><br />
 
-  <img width="100%" src="./assets/snake-matrix.svg?v=aura4" alt="Aura Contribution Snake Live Eating" />
+  <img width="100%" src="./assets/aura-telemetry.svg?v=aura6" alt="Aura Quantum Profile Telemetry" />
+
+  <br /><br />
+
+  <img width="100%" src="./assets/snake-matrix.svg?v=aura6" alt="Aura Cyber-Viper v2.0 Contribution Harvester" />
 </div>
