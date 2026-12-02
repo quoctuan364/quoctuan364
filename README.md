@@ -45,28 +45,6 @@
   <br /><br />
 
   <img width="100%" src="./assets/snake-matrix.svg?v=aura4" alt="Aura Contribution Snake Live Eating" />
-
-  <br /><br />
-
-  <p>
-    <img height="180" src="https://gitcard-studio.creativecode.com.co/api/stats?username=quoctuan364&theme=tokyonight&locale=en" alt="GitHub Stats" />
-    <img height="180" src="https://gitcard-studio.creativecode.com.co/api/languages?username=quoctuan364&theme=tokyonight&locale=en" alt="Top Languages" />
-  </p>
-
-  <p>
-    <img height="180" src="https://streak-stats.demolab.com/?user=quoctuan364&background=0D0B18&border=A277FF&stroke=A277FF&ring=61FFCA&fire=F694FF&currStreakNum=EDECEE&sideNums=EDECEE&currStreakLabel=61FFCA&sideLabels=A277FF&dates=6D6D6D" alt="GitHub Streak Stats" />
-    <img height="180" src="https://gitcard-studio.creativecode.com.co/api/rank?username=quoctuan364&theme=tokyonight&locale=en" alt="Developer Rank" />
-  </p>
-
-  <p>
-    <img width="100%" src="https://gitcard-studio.creativecode.com.co/api/commit-activity?username=quoctuan364&theme=neon&locale=en" alt="Commit Activity Matrix" />
-  </p>
-
-  <br />
-
-  <p>
-    <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=aura" alt="Random Dev Quote" />
-  </p>
 </div>
 
 ```js
