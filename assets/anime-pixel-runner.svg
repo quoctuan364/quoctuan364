@@ -1,28 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="Cyber Tokyo Pixel-Art Anime Samurai Runner">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="Raiden Shogun 16-bit Pixel Inazuma Runner">
   <style>
-    /* Crisp pixel parallax layers */
     .skyline-far { animation: scrollSlow 26s linear infinite; }
     .street-mid { animation: scrollMed 11s linear infinite; }
     .ground-fast { animation: scrollFast 2.4s linear infinite; }
 
-    /* Pixel Samurai 2-frame run cycle + body bob */
-    .samurai-bob { animation: runBob 0.36s steps(2, end) infinite; }
-    .leg-frame-a { animation: frameA 0.36s steps(1, end) infinite; }
-    .leg-frame-b { animation: frameB 0.36s steps(1, end) infinite; }
-    .scarf-a { animation: frameA 0.28s steps(1, end) infinite; }
-    .scarf-b { animation: frameB 0.28s steps(1, end) infinite; }
+    /* Pixel Raiden Shogun glide + flowing braid and kimono */
+    .raiden-glide { animation: floatGlide 1.6s ease-in-out infinite; }
+    .braid-a { animation: frameA 0.34s steps(1, end) infinite; }
+    .braid-b { animation: frameB 0.34s steps(1, end) infinite; }
+    .chakra-spin { animation: chakraPulse 2.4s ease-in-out infinite; }
 
-    /* Katana energy slash pulse */
-    .katana-arc { animation: slashFlash 2.8s ease-out infinite; }
-    .bug-approach { animation: bugMove 2.8s linear infinite; }
-    .bug-burst { animation: burstPop 2.8s ease-out infinite; }
+    /* Musou no Hitotachi Electro Slash */
+    .electro-slash { animation: slashFlash 2.6s ease-out infinite; }
+    .lightning-bolt { animation: boltFlash 2.6s steps(2, end) infinite; }
+    .bug-approach { animation: bugMove 2.6s linear infinite; }
+    .bug-burst { animation: burstPop 2.6s ease-out infinite; }
 
-    /* Pixel Black Cat (Kuro Neko) trotting behind */
-    .cat-bob { animation: catBob 0.42s steps(2, end) infinite; }
-    .cat-leg-a { animation: frameA 0.42s steps(1, end) infinite; }
-    .cat-leg-b { animation: frameB 0.42s steps(1, end) infinite; }
-
-    /* Pixel Sakura petals falling diagonally */
+    /* Falling Inazuma Electro Sakura petals */
     .sp1 { animation: pxSakura 4.6s linear infinite; }
     .sp2 { animation: pxSakura 5.4s linear -1.5s infinite; }
     .sp3 { animation: pxSakura 4.1s linear -2.8s infinite; }
@@ -36,50 +30,34 @@
     .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
     .jp { font-family: 'Yu Gothic UI', 'Meiryo', system-ui, sans-serif; }
 
-    @keyframes scrollSlow {
-      0% { transform: translateX(0px); }
-      100% { transform: translateX(-600px); }
-    }
-    @keyframes scrollMed {
-      0% { transform: translateX(0px); }
-      100% { transform: translateX(-600px); }
-    }
-    @keyframes scrollFast {
-      0% { transform: translateX(0px); }
-      100% { transform: translateX(-120px); }
-    }
-    @keyframes runBob {
-      0% { transform: translateY(0px); }
-      100% { transform: translateY(-4px); }
-    }
-    @keyframes catBob {
-      0% { transform: translateY(0px); }
-      100% { transform: translateY(-3px); }
-    }
-    @keyframes frameA {
-      0%, 49% { opacity: 1; }
-      50%, 100% { opacity: 0; }
-    }
-    @keyframes frameB {
-      0%, 49% { opacity: 0; }
-      50%, 100% { opacity: 1; }
-    }
+    @keyframes scrollSlow { 0% { transform: translateX(0px); } 100% { transform: translateX(-600px); } }
+    @keyframes scrollMed { 0% { transform: translateX(0px); } 100% { transform: translateX(-600px); } }
+    @keyframes scrollFast { 0% { transform: translateX(0px); } 100% { transform: translateX(-120px); } }
+    @keyframes floatGlide { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-7px); } }
+    @keyframes frameA { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    @keyframes frameB { 0%, 49% { opacity: 0; } 50%, 100% { opacity: 1; } }
+    @keyframes chakraPulse { 0%, 100% { opacity: 0.72; } 50% { opacity: 1; } }
     @keyframes slashFlash {
-      0%, 58% { opacity: 0; transform: scale(0.7); }
-      64% { opacity: 1; transform: scale(1.06); }
-      78% { opacity: 0; transform: scale(1.15); }
+      0%, 56% { opacity: 0; transform: scale(0.72); }
+      63% { opacity: 1; transform: scale(1.08); }
+      78% { opacity: 0; transform: scale(1.18); }
       100% { opacity: 0; }
     }
+    @keyframes boltFlash {
+      0%, 58% { opacity: 0; }
+      62%, 72% { opacity: 1; }
+      76%, 100% { opacity: 0; }
+    }
     @keyframes bugMove {
-      0% { transform: translateX(640px); opacity: 0; }
+      0% { transform: translateX(650px); opacity: 0; }
       10% { opacity: 1; }
-      62% { transform: translateX(0px); opacity: 1; }
-      65%, 100% { transform: translateX(-16px); opacity: 0; }
+      61% { transform: translateX(0px); opacity: 1; }
+      64%, 100% { transform: translateX(-16px); opacity: 0; }
     }
     @keyframes burstPop {
-      0%, 62% { opacity: 0; transform: scale(0.5); }
-      68% { opacity: 1; transform: scale(1.15); }
-      84% { opacity: 0; transform: scale(1.65); }
+      0%, 61% { opacity: 0; transform: scale(0.5); }
+      68% { opacity: 1; transform: scale(1.18); }
+      84% { opacity: 0; transform: scale(1.68); }
       100% { opacity: 0; }
     }
     @keyframes pxSakura {
@@ -92,35 +70,35 @@
   </style>
 
   <defs>
-    <clipPath id="pxFrame">
+    <clipPath id="inazumaClip">
       <rect x="0" y="0" width="1200" height="260" rx="16"/>
     </clipPath>
 
-    <linearGradient id="pxSky" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#070514"/>
-      <stop offset="55%" stop-color="#191038"/>
-      <stop offset="100%" stop-color="#351654"/>
+    <linearGradient id="inazumaSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#070414"/>
+      <stop offset="50%" stop-color="#1b0e3d"/>
+      <stop offset="100%" stop-color="#3c186e"/>
     </linearGradient>
 
-    <linearGradient id="pxGround" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#1d1238"/>
-      <stop offset="100%" stop-color="#090614"/>
+    <linearGradient id="inazumaGround" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#221247"/>
+      <stop offset="100%" stop-color="#090516"/>
     </linearGradient>
 
-    <linearGradient id="slashGrad" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#61ffca"/>
-      <stop offset="50%" stop-color="#ffffff"/>
-      <stop offset="100%" stop-color="#f694ff"/>
+    <linearGradient id="electroArc" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="45%" stop-color="#e0aaff"/>
+      <stop offset="100%" stop-color="#a277ff"/>
     </linearGradient>
 
-    <linearGradient id="edgeBar" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#61ffca" stop-opacity="0.25"/>
-      <stop offset="50%" stop-color="#f694ff" stop-opacity="0.85"/>
-      <stop offset="100%" stop-color="#a277ff" stop-opacity="0.3"/>
+    <linearGradient id="electroRim" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#a277ff" stop-opacity="0.25"/>
+      <stop offset="50%" stop-color="#f694ff" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#61ffca" stop-opacity="0.3"/>
     </linearGradient>
 
-    <filter id="pxGlow" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="3.5" result="b"/>
+    <filter id="eGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
       <feMerge>
         <feMergeNode in="b"/>
         <feMergeNode in="SourceGraphic"/>
@@ -128,110 +106,75 @@
     </filter>
   </defs>
 
-  <g clip-path="url(#pxFrame)">
-    <!-- Retro Anime Night Sky -->
-    <rect x="0" y="0" width="1200" height="210" fill="url(#pxSky)"/>
+  <g clip-path="url(#inazumaClip)">
+    <!-- Inazuma Electro Storm Sky -->
+    <rect x="0" y="0" width="1200" height="210" fill="url(#inazumaSky)"/>
 
     <!-- Pixel Stars -->
     <g shape-rendering="crispEdges" fill="#ffffff">
-      <rect class="star-tw" x="90" y="34" width="4" height="4"/>
-      <rect x="210" y="54" width="3" height="3" fill="#61ffca"/>
-      <rect class="star-tw" x="340" y="28" width="4" height="4" fill="#f694ff"/>
-      <rect x="520" y="48" width="3" height="3"/>
-      <rect class="star-tw" x="680" y="32" width="4" height="4" fill="#ffca85"/>
-      <rect x="820" y="60" width="3" height="3" fill="#61ffca"/>
-      <rect class="star-tw" x="1080" y="42" width="4" height="4"/>
+      <rect class="star-tw" x="95" y="34" width="4" height="4"/>
+      <rect x="230" y="52" width="3" height="3" fill="#e0aaff"/>
+      <rect class="star-tw" x="380" y="28" width="4" height="4" fill="#f694ff"/>
+      <rect x="560" y="48" width="3" height="3"/>
+      <rect class="star-tw" x="720" y="32" width="4" height="4" fill="#a277ff"/>
+      <rect x="1090" y="42" width="4" height="4" fill="#e0aaff"/>
     </g>
 
-    <!-- Glowing Pixel Anime Moon -->
-    <circle cx="980" cy="82" r="46" fill="#f694ff" opacity="0.22" filter="url(#pxGlow)"/>
-    <circle cx="980" cy="82" r="30" fill="#fff0f8"/>
+    <!-- Violet Electro Moon -->
+    <circle cx="980" cy="84" r="48" fill="#a277ff" opacity="0.28" filter="url(#eGlow)"/>
+    <circle cx="980" cy="84" r="30" fill="#f8ebff"/>
 
-    <!-- Parallax Layer 1: Far Tokyo Pixel Skyline (repeats every 600px) -->
-    <g class="skyline-far" shape-rendering="crispEdges" fill="#130b2c">
-      <!-- Tile 1 (0..600) -->
-      <rect x="20" y="128" width="48" height="82"/>
-      <rect x="76" y="102" width="56" height="108"/>
-      <rect x="142" y="138" width="44" height="72"/>
-      <rect x="200" y="88" width="64" height="122"/>
-      <rect x="280" y="122" width="52" height="88"/>
-      <rect x="348" y="106" width="68" height="104"/>
-      <rect x="430" y="132" width="50" height="78"/>
-      <rect x="496" y="94" width="76" height="116"/>
-      <!-- Tiny glowing pixel windows -->
-      <g fill="#a277ff" opacity="0.55">
-        <rect x="86" y="114" width="6" height="6"/><rect x="104" y="114" width="6" height="6"/>
-        <rect x="214" y="102" width="6" height="6" fill="#61ffca"/><rect x="234" y="122" width="6" height="6"/>
-        <rect x="364" y="120" width="6" height="6" fill="#f694ff"/><rect x="514" y="110" width="6" height="6" fill="#ffca85"/>
-      </g>
-      <!-- Tile 2 (600..1200) -->
-      <rect x="620" y="128" width="48" height="82"/>
-      <rect x="676" y="102" width="56" height="108"/>
-      <rect x="742" y="138" width="44" height="72"/>
-      <rect x="800" y="88" width="64" height="122"/>
-      <rect x="880" y="122" width="52" height="88"/>
-      <rect x="948" y="106" width="68" height="104"/>
-      <rect x="1030" y="132" width="50" height="78"/>
-      <rect x="1096" y="94" width="76" height="116"/>
-      <g fill="#a277ff" opacity="0.55">
-        <rect x="686" y="114" width="6" height="6"/><rect x="704" y="114" width="6" height="6"/>
-        <rect x="814" y="102" width="6" height="6" fill="#61ffca"/><rect x="834" y="122" width="6" height="6"/>
-        <rect x="964" y="120" width="6" height="6" fill="#f694ff"/><rect x="1114" y="110" width="6" height="6" fill="#ffca85"/>
-      </g>
-      <!-- Tile 3 (1200..1800) -->
-      <rect x="1220" y="128" width="48" height="82"/>
-      <rect x="1276" y="102" width="56" height="108"/>
-      <rect x="1342" y="138" width="44" height="72"/>
-      <rect x="1400" y="88" width="64" height="122"/>
-      <rect x="1480" y="122" width="52" height="88"/>
-      <rect x="1548" y="106" width="68" height="104"/>
-      <rect x="1630" y="132" width="50" height="78"/>
-      <rect x="1696" y="94" width="76" height="116"/>
-    </g>
-
-    <!-- Parallax Layer 2: Midground Pixel Torii Gates & Neon Street Lanterns (repeats every 600px) -->
-    <g class="street-mid" shape-rendering="crispEdges">
+    <!-- Parallax Far Inazuma Castle / Tenshukaku Silhouette -->
+    <g class="skyline-far" shape-rendering="crispEdges" fill="#130a2e">
       <!-- Tile 1 -->
-      <g transform="translate(140, 128)">
-        <rect x="0" y="0" width="96" height="8" fill="#ff5e8e"/>
-        <rect x="10" y="14" width="76" height="6" fill="#c92a6a"/>
-        <rect x="16" y="8" width="8" height="74" fill="#c92a6a"/>
-        <rect x="72" y="8" width="8" height="74" fill="#c92a6a"/>
-        <rect x="44" y="8" width="8" height="10" fill="#ffca85"/>
-      </g>
-      <g transform="translate(460, 148)">
-        <rect x="8" y="0" width="4" height="62" fill="#2c1d52"/>
-        <rect x="2" y="8" width="16" height="22" fill="#ff5e8e" filter="url(#pxGlow)"/>
-        <rect x="6" y="12" width="8" height="14" fill="#ffd6ec"/>
-      </g>
+      <rect x="40" y="138" width="60" height="72"/>
+      <polygon points="24,142 70,118 116,142"/>
+      <rect x="240" y="106" width="90" height="104"/>
+      <polygon points="220,110 285,80 350,110"/>
+      <polygon points="236,88 285,64 334,88"/>
+      <rect x="440" y="130" width="68" height="80"/>
+      <polygon points="426,134 474,112 522,134"/>
       <!-- Tile 2 -->
-      <g transform="translate(740, 128)">
-        <rect x="0" y="0" width="96" height="8" fill="#ff5e8e"/>
-        <rect x="10" y="14" width="76" height="6" fill="#c92a6a"/>
-        <rect x="16" y="8" width="8" height="74" fill="#c92a6a"/>
-        <rect x="72" y="8" width="8" height="74" fill="#c92a6a"/>
-        <rect x="44" y="8" width="8" height="10" fill="#ffca85"/>
-      </g>
-      <g transform="translate(1060, 148)">
-        <rect x="8" y="0" width="4" height="62" fill="#2c1d52"/>
-        <rect x="2" y="8" width="16" height="22" fill="#61ffca" filter="url(#pxGlow)"/>
-        <rect x="6" y="12" width="8" height="14" fill="#e6fff7"/>
-      </g>
+      <rect x="640" y="138" width="60" height="72"/>
+      <polygon points="624,142 670,118 716,142"/>
+      <rect x="840" y="106" width="90" height="104"/>
+      <polygon points="820,110 885,80 950,110"/>
+      <polygon points="836,88 885,64 934,88"/>
+      <rect x="1040" y="130" width="68" height="80"/>
+      <polygon points="1026,134 1074,112 1122,134"/>
       <!-- Tile 3 -->
-      <g transform="translate(1340, 128)">
-        <rect x="0" y="0" width="96" height="8" fill="#ff5e8e"/>
-        <rect x="10" y="14" width="76" height="6" fill="#c92a6a"/>
-        <rect x="16" y="8" width="8" height="74" fill="#c92a6a"/>
-        <rect x="72" y="8" width="8" height="74" fill="#c92a6a"/>
+      <rect x="1240" y="138" width="60" height="72"/>
+      <rect x="1440" y="106" width="90" height="104"/>
+      <rect x="1640" y="130" width="68" height="80"/>
+    </g>
+
+    <!-- Parallax Midground Inazuma Torii Gates & Electro Lanterns -->
+    <g class="street-mid" shape-rendering="crispEdges">
+      <g transform="translate(150, 128)">
+        <rect x="0" y="0" width="96" height="8" fill="#b967ff"/>
+        <rect x="10" y="14" width="76" height="6" fill="#7c3aed"/>
+        <rect x="16" y="8" width="8" height="74" fill="#6d28d9"/>
+        <rect x="72" y="8" width="8" height="74" fill="#6d28d9"/>
         <rect x="44" y="8" width="8" height="10" fill="#ffca85"/>
+      </g>
+      <g transform="translate(750, 128)">
+        <rect x="0" y="0" width="96" height="8" fill="#b967ff"/>
+        <rect x="10" y="14" width="76" height="6" fill="#7c3aed"/>
+        <rect x="16" y="8" width="8" height="74" fill="#6d28d9"/>
+        <rect x="72" y="8" width="8" height="74" fill="#6d28d9"/>
+        <rect x="44" y="8" width="8" height="10" fill="#ffca85"/>
+      </g>
+      <g transform="translate(1350, 128)">
+        <rect x="0" y="0" width="96" height="8" fill="#b967ff"/>
+        <rect x="16" y="8" width="8" height="74" fill="#6d28d9"/>
+        <rect x="72" y="8" width="8" height="74" fill="#6d28d9"/>
       </g>
     </g>
 
-    <!-- Rooftop Neon Street Floor -->
-    <rect x="0" y="208" width="1200" height="52" fill="url(#pxGround)"/>
-    <line x1="0" y1="208" x2="1200" y2="208" stroke="#61ffca" stroke-width="2" filter="url(#pxGlow)"/>
-    <!-- Fast scrolling neon street dashes -->
-    <g class="ground-fast" shape-rendering="crispEdges" fill="#a277ff" opacity="0.55">
+    <!-- Electro Floor -->
+    <rect x="0" y="208" width="1200" height="52" fill="url(#inazumaGround)"/>
+    <line x1="0" y1="208" x2="1200" y2="208" stroke="#c084fc" stroke-width="2.2" filter="url(#eGlow)"/>
+    <g class="ground-fast" shape-rendering="crispEdges" fill="#a277ff" opacity="0.6">
       <rect x="0" y="226" width="44" height="4"/><rect x="120" y="226" width="44" height="4"/>
       <rect x="240" y="226" width="44" height="4"/><rect x="360" y="226" width="44" height="4"/>
       <rect x="480" y="226" width="44" height="4"/><rect x="600" y="226" width="44" height="4"/>
@@ -240,129 +183,113 @@
       <rect x="1200" y="226" width="44" height="4"/>
     </g>
 
-    <!-- ==================== PIXEL BLACK CAT (KURO NEKO) TROTTING BEHIND ==================== -->
-    <g transform="translate(210, 174)" shape-rendering="crispEdges">
-      <g class="cat-bob">
-        <!-- Curved wagging pixel tail -->
-        <rect x="0" y="8" width="4" height="12" fill="#18122b"/>
-        <rect x="4" y="4" width="4" height="8" fill="#18122b"/>
-        <rect x="4" y="16" width="8" height="4" fill="#18122b"/>
-        <!-- Body -->
-        <rect x="12" y="14" width="22" height="12" fill="#18122b"/>
-        <!-- Head + pointy ears -->
-        <rect x="26" y="4" width="14" height="12" fill="#18122b"/>
-        <rect x="26" y="0" width="4" height="4" fill="#18122b"/>
-        <rect x="36" y="0" width="4" height="4" fill="#18122b"/>
-        <!-- Glowing anime mint eyes + red collar -->
-        <rect x="34" y="8" width="4" height="3" fill="#61ffca" filter="url(#pxGlow)"/>
-        <rect x="26" y="15" width="12" height="3" fill="#ff5e8e"/>
-        <!-- 2-frame pixel legs -->
-        <g class="cat-leg-a" fill="#18122b">
-          <rect x="12" y="26" width="4" height="8"/>
-          <rect x="30" y="26" width="4" height="8"/>
-        </g>
-        <g class="cat-leg-b" fill="#18122b">
-          <rect x="16" y="26" width="4" height="6"/>
-          <rect x="26" y="26" width="4" height="8"/>
-        </g>
-      </g>
-    </g>
-
-    <!-- ==================== 16-BIT PIXEL ANIME CYBER-SAMURAI RUNNER ==================== -->
-    <g transform="translate(330, 134)" shape-rendering="crispEdges">
-      <g class="samurai-bob">
-        <!-- Fluttering Neon-Pink Anime Scarf (2 frames) -->
-        <g class="scarf-a" fill="#ff5e8e">
-          <rect x="-34" y="22" width="14" height="6"/>
-          <rect x="-20" y="26" width="16" height="6"/>
-          <rect x="-4" y="24" width="14" height="6"/>
-          <rect x="-38" y="18" width="8" height="4" fill="#ffb8dc"/>
-        </g>
-        <g class="scarf-b" fill="#ff5e8e">
-          <rect x="-36" y="28" width="16" height="6"/>
-          <rect x="-20" y="22" width="16" height="6"/>
-          <rect x="-4" y="24" width="14" height="6"/>
-          <rect x="-42" y="26" width="8" height="4" fill="#ffb8dc"/>
+    <!-- ==================== 16-BIT PIXEL RAIDEN SHOGUN (ELECTRO ARCHON) ==================== -->
+    <g transform="translate(320, 118)">
+      <g class="raiden-glide">
+        <!-- Chakra Desiderata Electro Ring behind Raiden Shogun -->
+        <g class="chakra-spin" filter="url(#eGlow)">
+          <circle cx="18" cy="36" r="36" fill="none" stroke="#c084fc" stroke-width="2.6" stroke-dasharray="10 5"/>
+          <circle cx="18" cy="36" r="30" fill="none" stroke="#f694ff" stroke-width="1.2" opacity="0.7"/>
+          <circle cx="18" cy="0" r="3.5" fill="#ffffff"/>
+          <circle cx="54" cy="36" r="3.5" fill="#e0aaff"/>
+          <circle cx="18" cy="72" r="3.5" fill="#e0aaff"/>
+          <circle cx="-18" cy="36" r="3.5" fill="#ffffff"/>
         </g>
 
-        <!-- Spiky Anime Hair & Head -->
-        <rect x="10" y="2" width="22" height="16" fill="#0d091d"/>
-        <rect x="6" y="6" width="6" height="8" fill="#0d091d"/>
-        <rect x="14" y="0" width="14" height="4" fill="#a277ff"/>
-        <!-- Face + Glowing Cyber Visor / Anime Eye -->
-        <rect x="18" y="10" width="14" height="10" fill="#ffd9c4"/>
-        <rect x="24" y="12" width="8" height="4" fill="#61ffca" filter="url(#pxGlow)"/>
+        <g shape-rendering="crispEdges">
+          <!-- Long Braided Violet Hair fluttering behind (2 frames) -->
+          <g class="braid-a" fill="#6b3fa0">
+            <rect x="-18" y="22" width="12" height="8"/>
+            <rect x="-30" y="28" width="14" height="8"/>
+            <rect x="-40" y="34" width="12" height="6" fill="#a277ff"/>
+            <rect x="-26" y="26" width="4" height="4" fill="#ffca85"/>
+          </g>
+          <g class="braid-b" fill="#6b3fa0">
+            <rect x="-18" y="26" width="12" height="8"/>
+            <rect x="-32" y="22" width="14" height="8"/>
+            <rect x="-44" y="26" width="12" height="6" fill="#a277ff"/>
+            <rect x="-28" y="24" width="4" height="4" fill="#ffca85"/>
+          </g>
 
-        <!-- Dark Cyberpunk Haori Jacket + Mint Trim -->
-        <rect x="10" y="22" width="22" height="24" fill="#181230"/>
-        <rect x="10" y="22" width="22" height="4" fill="#ff5e8e"/>
-        <rect x="28" y="26" width="4" height="20" fill="#61ffca"/>
-        <rect x="6" y="34" width="8" height="12" fill="#231942"/>
+          <!-- Head, Violet Hair & Golden Hairpin -->
+          <rect x="8" y="8" width="22" height="16" fill="#5b2c91"/>
+          <rect x="6" y="12" width="4" height="14" fill="#4c1d95"/>
+          <rect x="8" y="6" width="8" height="4" fill="#ffca85"/>
+          <rect x="12" y="8" width="4" height="4" fill="#f694ff"/>
+          <!-- Face + Glowing Electro Violet Eyes -->
+          <rect x="16" y="14" width="14" height="10" fill="#ffe0d1"/>
+          <rect x="23" y="17" width="5" height="4" fill="#c084fc" filter="url(#eGlow)"/>
+          <rect x="25" y="18" width="2" height="2" fill="#ffffff"/>
 
-        <!-- Glowing Neon Katana Blade held ready -->
-        <rect x="28" y="32" width="10" height="4" fill="#ffca85"/>
-        <rect x="38" y="28" width="44" height="4" fill="#61ffca" filter="url(#pxGlow)"/>
-        <rect x="44" y="28" width="34" height="2" fill="#ffffff"/>
+          <!-- Purple & Lavender Inazuma Kimono + Gold Obi -->
+          <rect x="10" y="24" width="20" height="28" fill="#4c1d95"/>
+          <rect x="10" y="24" width="20" height="5" fill="#e9d5ff"/>
+          <rect x="10" y="36" width="20" height="5" fill="#ff5e8e"/>
+          <rect x="14" y="36" width="12" height="3" fill="#ffca85"/>
+          <!-- Flowing Kimono Sleeve -->
+          <rect x="2" y="28" width="10" height="18" fill="#7c3aed"/>
+          <rect x="2" y="42" width="10" height="4" fill="#f694ff"/>
+          <!-- Boots hovering over ground -->
+          <rect x="12" y="52" width="6" height="14" fill="#1e1138"/>
+          <rect x="22" y="52" width="6" height="12" fill="#1e1138"/>
+          <rect x="12" y="64" width="8" height="4" fill="#a277ff"/>
+          <rect x="22" y="62" width="8" height="4" fill="#a277ff"/>
 
-        <!-- 2-Frame Pixel Running Legs -->
-        <g class="leg-frame-a">
-          <rect x="8" y="46" width="8" height="16" fill="#120d26"/>
-          <rect x="4" y="60" width="10" height="6" fill="#61ffca"/>
-          <rect x="24" y="46" width="8" height="14" fill="#120d26"/>
-          <rect x="28" y="58" width="10" height="6" fill="#ff5e8e"/>
-        </g>
-        <g class="leg-frame-b">
-          <rect x="14" y="46" width="8" height="16" fill="#120d26"/>
-          <rect x="14" y="62" width="10" height="6" fill="#61ffca"/>
-          <rect x="22" y="46" width="8" height="12" fill="#120d26"/>
-          <rect x="24" y="56" width="10" height="6" fill="#ff5e8e"/>
+          <!-- Musou Isshin — Glowing Electro Katana -->
+          <rect x="28" y="34" width="10" height="4" fill="#ffca85"/>
+          <rect x="38" y="29" width="50" height="5" fill="#c084fc" filter="url(#eGlow)"/>
+          <rect x="42" y="30" width="42" height="2" fill="#ffffff"/>
         </g>
       </g>
     </g>
 
-    <!-- Katana Neon Slash Arc when slicing approaching Bug Spirit -->
-    <g transform="translate(430, 152)">
-      <path class="katana-arc" d="M -18 36 Q 34 -18, 56 42 Q 22 14, -18 36 Z" fill="url(#slashGrad)" filter="url(#pxGlow)"/>
+    <!-- Musou no Hitotachi Electro Lightning Bolt from sky + Slash Arc -->
+    <g class="lightning-bolt" filter="url(#eGlow)">
+      <polyline points="495,0 472,62 496,92 468,158 486,208" fill="none" stroke="#ffffff" stroke-width="3.5"/>
+      <polyline points="495,0 472,62 496,92 468,158 486,208" fill="none" stroke="#c084fc" stroke-width="7" opacity="0.55"/>
+    </g>
+    <g transform="translate(432, 146)">
+      <path class="electro-slash" d="M -18 42 Q 38 -22, 66 48 Q 26 14, -18 42 Z" fill="url(#electroArc)" filter="url(#eGlow)"/>
     </g>
 
-    <!-- Approaching Pixel Bug Slime Spirit ("BUG") getting sliced -->
-    <g class="bug-approach" transform="translate(462, 174)" shape-rendering="crispEdges">
-      <rect x="6" y="6" width="24" height="20" fill="#ff5e8e" filter="url(#pxGlow)"/>
+    <!-- Approaching Bug Spirit sliced by Electro -->
+    <g class="bug-approach" transform="translate(468, 172)" shape-rendering="crispEdges">
+      <rect x="6" y="6" width="24" height="20" fill="#ff5e8e" filter="url(#eGlow)"/>
       <rect x="2" y="12" width="32" height="14" fill="#ff5e8e"/>
       <rect x="10" y="14" width="5" height="5" fill="#0d091d"/>
       <rect x="21" y="14" width="5" height="5" fill="#0d091d"/>
       <text x="18" y="-2" text-anchor="middle" fill="#ffca85" font-size="9" font-weight="800" class="mono">BUG</text>
     </g>
 
-    <!-- Pixel Explosion Particles on Slash -->
-    <g class="bug-burst" transform="translate(476, 184)" shape-rendering="crispEdges" filter="url(#pxGlow)">
-      <rect x="-18" y="-14" width="6" height="6" fill="#61ffca"/>
-      <rect x="14" y="-18" width="6" height="6" fill="#ff5e8e"/>
-      <rect x="20" y="4" width="5" height="5" fill="#ffca85"/>
+    <!-- Electro Burst Particles -->
+    <g class="bug-burst" transform="translate(482, 182)" shape-rendering="crispEdges" filter="url(#eGlow)">
+      <rect x="-18" y="-14" width="6" height="6" fill="#e0aaff"/>
+      <rect x="14" y="-18" width="6" height="6" fill="#ffffff"/>
+      <rect x="20" y="4" width="5" height="5" fill="#a277ff"/>
       <rect x="-12" y="12" width="5" height="5" fill="#f694ff"/>
-      <text x="4" y="-22" text-anchor="middle" fill="#61ffca" font-size="11" font-weight="800" class="mono">+500 XP</text>
+      <text x="4" y="-22" text-anchor="middle" fill="#e0aaff" font-size="11" font-weight="800" class="mono">⚡ ELECTRO!</text>
     </g>
 
-    <!-- Falling Pixel Sakura Petals -->
-    <g shape-rendering="crispEdges" filter="url(#pxGlow)">
+    <!-- Falling Inazuma Sakura Petals -->
+    <g shape-rendering="crispEdges" filter="url(#eGlow)">
       <rect class="sp1" x="1080" y="10" width="6" height="4" fill="#ffb8dc"/>
       <rect class="sp2" x="860" y="14" width="5" height="4" fill="#f694ff"/>
       <rect class="sp3" x="640" y="8" width="6" height="4" fill="#ffd6ec"/>
-      <rect class="sp4" x="450" y="12" width="5" height="4" fill="#ff8ec7"/>
+      <rect class="sp4" x="450" y="12" width="5" height="4" fill="#e0aaff"/>
       <rect class="sp5" x="260" y="10" width="6" height="4" fill="#ffb8dc"/>
-      <rect class="sp6" x="960" y="16" width="5" height="4" fill="#61ffca"/>
+      <rect class="sp6" x="960" y="16" width="5" height="4" fill="#c084fc"/>
     </g>
 
-    <!-- Minimal Retro-Anime HUD -->
+    <!-- Minimal Inazuma HUD -->
     <g transform="translate(26, 28)">
-      <rect class="hud-dot" x="0" y="-8" width="7" height="7" fill="#61ffca"/>
-      <text x="16" y="0" fill="#f3eeff" font-size="11.5" font-weight="800" letter-spacing="1.8" class="mono">PIXEL RONIN // <tspan class="jp" fill="#ff8ec7">深夜東京・バグ斬り</tspan></text>
+      <rect class="hud-dot" x="0" y="-8" width="7" height="7" fill="#c084fc"/>
+      <text x="16" y="0" fill="#f3eeff" font-size="11.5" font-weight="800" letter-spacing="1.8" class="mono">RAIDEN SHOGUN // <tspan class="jp" fill="#e0aaff">稲妻・無想の一太刀</tspan></text>
     </g>
     <g transform="translate(1174, 28)" text-anchor="end">
-      <text x="0" y="0" fill="#61ffca" font-size="11" font-weight="700" letter-spacing="1.6" class="mono">COMBO: ∞ · ZERO BUGS · 60 FPS</text>
+      <text x="0" y="0" fill="#e0aaff" font-size="11" font-weight="700" letter-spacing="1.6" class="mono">ELECTRO ARCHON · INAZUMA ETERNITY</text>
     </g>
 
-    <line x1="0" y1="1" x2="1200" y2="1" stroke="url(#edgeBar)" stroke-width="1.5"/>
-    <line x1="0" y1="259" x2="1200" y2="259" stroke="url(#edgeBar)" stroke-width="1.2" opacity="0.5"/>
+    <line x1="0" y1="1" x2="1200" y2="1" stroke="url(#electroRim)" stroke-width="1.5"/>
+    <line x1="0" y1="259" x2="1200" y2="259" stroke="url(#electroRim)" stroke-width="1.2" opacity="0.5"/>
   </g>
 </svg>

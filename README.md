@@ -1,6 +1,6 @@
 <div align="center">
   <!-- 1. ANIME HERO & IDENTITY -->
-  <img width="100%" src="./assets/aura-hero-anime.svg?v=aura12" alt="Quốc Tuấn — Makoto Shinkai x Cyberpunk Tokyo Anime Hero" />
+  <img width="100%" src="./assets/raiden-hero.svg?v=raiden1" alt="Quốc Tuấn — Raiden Shogun Inazuma Electro Hero" />
 
   <img width="100%" src="./assets/sakura-rain-stream.svg?v=aura10" alt="Falling Sakura Petals" />
 
@@ -23,7 +23,7 @@
 
   <!-- 2. PIXEL ANIME RONIN RUNNER & SAKURA SANCTUARY -->
   <a href="https://quoctuan364.github.io/quoctuan364/" title="Cyber Tokyo Pixel Ronin — Click to Play Live">
-    <img width="100%" src="./assets/anime-pixel-runner.svg?v=aura11" alt="Cyber Tokyo Pixel-Art Anime Samurai & Kuro-Neko Runner" />
+    <img width="100%" src="./assets/anime-pixel-runner.svg?v=raiden1" alt="Raiden Shogun 16-bit Pixel Inazuma Electro Runner" />
   </a>
 
   <br /><br />
