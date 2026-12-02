@@ -48,5 +48,17 @@
 
   <br /><br />
 
-  <img width="100%" src="./assets/snake-matrix.svg?v=aura6" alt="Aura Cyber-Viper v2.0 Contribution Harvester" />
+  <img width="100%" src="./assets/snake-viper-v2.svg" alt="Aura Cyber-Viper v2.0 Neural Harvester" />
+
+  <br /><br />
+
+  <img width="100%" src="./assets/aura-cyber-bonsai.svg" alt="Aura Cyber Bonsai and Cyber-Neko Companion" />
+
+  <br /><br />
+
+  <img width="100%" src="./assets/aura-candles-vinyl.svg" alt="Aura Commit Candlestick Exchange and Lo-Fi Vinyl Deck" />
+
+  <br /><br />
+
+  <img width="100%" src="./assets/aura-quote-footer.svg" alt="Aura Dark Holographic Quote Footer" />
 </div>
