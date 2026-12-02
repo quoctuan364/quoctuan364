@@ -6,7 +6,9 @@
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=800&color=61FFCA&center=true&vCenter=true&repeat=true&width=780&lines=Building+fast%2C+minimal+%26+thoughtful+digital+products.;Web+%26+Mobile+Engineering+%E2%80%94+React+%C2%B7+Next.js+%C2%B7+React+Native;Backend+%26+AI+Systems+%E2%80%94+Node.js+%C2%B7+FastAPI+%C2%B7+PostgreSQL+%C2%B7+SQLite;Aura+Dark+Aesthetics+%E2%80%94+Clean+Code+%26+High+Performance." alt="Aura Subtitle" />
 
   <p>
-    <a href="https://quoctuan364.github.io/quoctuan364/"><img src="https://img.shields.io/badge/LAUNCH_INTERACTIVE_PLAYGROUND-TR%E1%BB%8E_CHU%E1%BB%98T_N%C3%89_BUG_%2B_PIANO_%2B_SNAKE-61FFCA?style=for-the-badge&logo=gamepad&logoColor=0D0B18&labelColor=A277FF" alt="Launch Interactive Playground" /></a>
+    <a href="https://quoctuan364.github.io/quoctuan364/" title="Mở sân chơi tương tác: Trỏ chuột né Bug, Synth Piano, Cyber Snake">
+      <img width="88%" src="./assets/aura-playground-cta.svg?v=aura7" alt="Launch Interactive Playground — Trỏ chuột né Bug, Synth Piano, Cyber Snake" />
+    </a>
   </p>
 
   <p>
@@ -24,11 +26,20 @@
 
   <br /><br />
 
-  <img width="100%" src="./assets/aura-synthwave-highway.svg?v=aura6" alt="Cyber Horizon — Hyperspeed Synthwave Grid & Live Spectrum" />
+  <a href="https://github.com/quoctuan364" title="Live Animated Neofetch Terminal Stats">
+    <img width="100%" src="https://github-stats-terminal-style-five.vercel.app/api/stats?username=quoctuan364&theme=tokyonight" alt="Live Animated Neofetch Terminal — quoctuan364" />
+  </a>
 
   <br /><br />
 
-  <img width="100%" src="./assets/aura-quantum-wave.svg?v=aura6" alt="Quantum Neural Ocean — Fullstack & AI Architecture Flow" />
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=quoctuan364&theme=aura_dark" alt="Aura Dark Live Contribution Wave & Profile Summary" />
+
+  <br />
+
+  <p>
+    <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=quoctuan364&theme=aura_dark" alt="Top Languages (Aura Dark)" />
+    <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=quoctuan364&theme=aura_dark&utcOffset=7" alt="Productive Time UTC+7 (Aura Dark)" />
+  </p>
 
   <br /><br />
 
