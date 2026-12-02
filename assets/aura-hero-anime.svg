@@ -1,0 +1,371 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-label="Quốc Tuấn — Makoto Shinkai x Cyberpunk Tokyo Anime Hero">
+  <style>
+    .star-a { animation: twinkle 3.2s ease-in-out infinite; }
+    .star-b { animation: twinkle 4.8s ease-in-out 1.4s infinite; }
+    .star-c { animation: twinkle 3.9s ease-in-out 2.3s infinite; }
+
+    /* Makoto Shinkai twin comet glide and pulse */
+    .comet-core { animation: cometGlow 3.6s ease-in-out infinite; }
+    .comet-tail { stroke-dasharray: 280 900; animation: cometStream 5.2s linear infinite; }
+    .comet-tail-2 { stroke-dasharray: 210 900; animation: cometStream 6.4s linear 1.2s infinite; }
+
+    /* Drifting anime clouds */
+    .cloud-a { animation: cloudDriftA 14s ease-in-out infinite alternate; }
+    .cloud-b { animation: cloudDriftB 18s ease-in-out infinite alternate; }
+
+    /* Falling glowing Sakura petals across full canvas */
+    .petal-1 { animation: sakuraFall1 7.2s linear infinite; }
+    .petal-2 { animation: sakuraFall2 8.8s linear -2.1s infinite; }
+    .petal-3 { animation: sakuraFall3 6.6s linear -4.0s infinite; }
+    .petal-4 { animation: sakuraFall1 9.4s linear -5.5s infinite; }
+    .petal-5 { animation: sakuraFall2 7.8s linear -1.3s infinite; }
+    .petal-6 { animation: sakuraFall3 8.2s linear -3.4s infinite; }
+
+    /* Subtle cyberpunk neon sign flicker */
+    .neon-flicker-1 { animation: neonBlink 5.4s ease-in-out infinite; }
+    .neon-flicker-2 { animation: neonBlink 7.1s ease-in-out 2.2s infinite; }
+
+    /* Title metallic sheen */
+    .title-sheen { animation: sheenSweep 4.6s ease-in-out infinite; }
+    .live-dot { animation: pulseDot 1.8s ease-in-out infinite; }
+
+    /* Water reflection shimmer at bottom */
+    .water-shimmer { animation: waterWave 4.5s ease-in-out infinite alternate; }
+
+    .sans { font-family: system-ui, -apple-system, 'Segoe UI', Inter, Roboto, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .jp { font-family: 'Yu Gothic UI', 'Meiryo', 'Hiragino Kaku Gothic ProN', system-ui, sans-serif; }
+
+    @keyframes twinkle { 0%, 100% { opacity: 0.22; } 50% { opacity: 1; } }
+    @keyframes cometGlow {
+      0%, 100% { opacity: 0.85; }
+      50% { opacity: 1; }
+    }
+    @keyframes cometStream {
+      0% { stroke-dashoffset: 1180; opacity: 0; }
+      10% { opacity: 0.95; }
+      65% { stroke-dashoffset: 0; opacity: 0.2; }
+      100% { stroke-dashoffset: 0; opacity: 0; }
+    }
+    @keyframes cloudDriftA {
+      0% { transform: translateX(-22px); }
+      100% { transform: translateX(26px); }
+    }
+    @keyframes cloudDriftB {
+      0% { transform: translateX(24px); }
+      100% { transform: translateX(-20px); }
+    }
+    @keyframes sakuraFall1 {
+      0% { transform: translate(0px, -40px) rotate(0deg); opacity: 0; }
+      12% { opacity: 0.95; }
+      85% { opacity: 0.85; }
+      100% { transform: translate(-180px, 460px) rotate(240deg); opacity: 0; }
+    }
+    @keyframes sakuraFall2 {
+      0% { transform: translate(0px, -30px) rotate(20deg); opacity: 0; }
+      15% { opacity: 0.9; }
+      85% { opacity: 0.8; }
+      100% { transform: translate(-220px, 450px) rotate(-210deg); opacity: 0; }
+    }
+    @keyframes sakuraFall3 {
+      0% { transform: translate(0px, -35px) rotate(-15deg); opacity: 0; }
+      14% { opacity: 0.85; }
+      85% { opacity: 0.75; }
+      100% { transform: translate(-150px, 460px) rotate(190deg); opacity: 0; }
+    }
+    @keyframes neonBlink {
+      0%, 92%, 96%, 100% { opacity: 1; }
+      94%, 98% { opacity: 0.45; }
+    }
+    @keyframes sheenSweep {
+      0% { transform: translateX(-220px); opacity: 0; }
+      20% { opacity: 0.85; }
+      55% { transform: translateX(520px); opacity: 0; }
+      100% { transform: translateX(520px); opacity: 0; }
+    }
+    @keyframes pulseDot { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+    @keyframes waterWave {
+      0% { transform: translateX(-14px); opacity: 0.5; }
+      100% { transform: translateX(14px); opacity: 0.85; }
+    }
+  </style>
+
+  <defs>
+    <clipPath id="animeFrame">
+      <rect x="0" y="0" width="1200" height="420" rx="16"/>
+    </clipPath>
+
+    <clipPath id="heroNameClip">
+      <text x="64" y="170" font-size="74" font-weight="800" letter-spacing="-2.2" class="sans">Quốc Tuấn.</text>
+    </clipPath>
+
+    <!-- Makoto Shinkai twilight-to-midnight sky -->
+    <linearGradient id="shinkaiSky" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#070514"/>
+      <stop offset="38%" stop-color="#140d33"/>
+      <stop offset="72%" stop-color="#2c1757"/>
+      <stop offset="100%" stop-color="#481e66"/>
+    </linearGradient>
+
+    <!-- Glowing anime horizon bloom -->
+    <radialGradient id="horizonBloom" cx="76%" cy="76%" r="52%">
+      <stop offset="0%" stop-color="#f694ff" stop-opacity="0.46"/>
+      <stop offset="40%" stop-color="#a277ff" stop-opacity="0.22"/>
+      <stop offset="75%" stop-color="#61ffca" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#070514" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Giant Anime Moon glow -->
+    <radialGradient id="moonHalo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff5fb" stop-opacity="0.96"/>
+      <stop offset="32%" stop-color="#f694ff" stop-opacity="0.65"/>
+      <stop offset="62%" stop-color="#a277ff" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#070514" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="cometGrad1" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="35%" stop-color="#61ffca" stop-opacity="0.95"/>
+      <stop offset="72%" stop-color="#f694ff" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#a277ff" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="cometGrad2" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffca85" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#f694ff" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#a277ff" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="cloudGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f694ff" stop-opacity="0.24"/>
+      <stop offset="55%" stop-color="#a277ff" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#140d33" stop-opacity="0.05"/>
+    </linearGradient>
+
+    <linearGradient id="toriiGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ff5e8e"/>
+      <stop offset="55%" stop-color="#c92a6a"/>
+      <stop offset="100%" stop-color="#3c0e38"/>
+    </linearGradient>
+
+    <linearGradient id="waterGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#221142"/>
+      <stop offset="45%" stop-color="#120926"/>
+      <stop offset="100%" stop-color="#070412"/>
+    </linearGradient>
+
+    <linearGradient id="leftScrim" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#070514" stop-opacity="0.92"/>
+      <stop offset="68%" stop-color="#0b0820" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#0b0820" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="nameAnimeGrad" x1="0%" y1="0%" x2="100%" y2="15%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="36%" stop-color="#f694ff"/>
+      <stop offset="72%" stop-color="#61ffca"/>
+      <stop offset="100%" stop-color="#ffca85"/>
+    </linearGradient>
+
+    <linearGradient id="sheenWhite" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="edgeRim" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f694ff" stop-opacity="0.25"/>
+      <stop offset="50%" stop-color="#61ffca" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#ff5e8e" stop-opacity="0.45"/>
+    </linearGradient>
+
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="heavyGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="12" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <g clip-path="url(#animeFrame)">
+    <!-- Twilight Shinkai Sky -->
+    <rect x="0" y="0" width="1200" height="352" fill="url(#shinkaiSky)"/>
+    <rect x="0" y="0" width="1200" height="420" fill="url(#horizonBloom)"/>
+
+    <!-- Starfield -->
+    <g fill="#ffffff">
+      <circle class="star-a" cx="520" cy="34" r="1.4"/>
+      <circle class="star-b" cx="610" cy="72" r="1.8" fill="#61ffca"/>
+      <circle class="star-c" cx="690" cy="28" r="1.2"/>
+      <circle class="star-a" cx="764" cy="64" r="1.6" fill="#f694ff"/>
+      <circle class="star-b" cx="848" cy="36" r="1.3"/>
+      <circle class="star-c" cx="932" cy="84" r="1.7" fill="#ffca85"/>
+      <circle class="star-a" cx="1014" cy="42" r="1.3"/>
+      <circle class="star-b" cx="1126" cy="54" r="1.8" fill="#61ffca"/>
+      <circle class="star-c" cx="1164" cy="112" r="1.2"/>
+      <circle class="star-a" cx="468" cy="96" r="1.3" fill="#a277ff"/>
+    </g>
+
+    <!-- Giant Luminous Anime Moon -->
+    <circle cx="965" cy="148" r="118" fill="url(#moonHalo)"/>
+    <circle cx="965" cy="148" r="56" fill="#fff4fa"/>
+    <circle cx="965" cy="148" r="56" fill="none" stroke="#f694ff" stroke-width="2" opacity="0.7" filter="url(#glow)"/>
+
+    <!-- Makoto Shinkai Split Comet (Kimi no Na wa style) -->
+    <g class="comet-core">
+      <!-- Permanent luminous comet ribbon across the night sky -->
+      <path d="M 1140 24 Q 900 102, 650 176" fill="none" stroke="url(#cometGrad1)" stroke-width="4.5" stroke-linecap="round" filter="url(#glow)"/>
+      <path d="M 1140 24 Q 915 112, 685 196" fill="none" stroke="url(#cometGrad2)" stroke-width="2.6" stroke-linecap="round" filter="url(#glow)"/>
+      <!-- Animated flowing stardust along comet -->
+      <path class="comet-tail" d="M 1140 24 Q 900 102, 650 176" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" filter="url(#glow)"/>
+      <path class="comet-tail-2" d="M 1140 24 Q 915 112, 685 196" fill="none" stroke="#61ffca" stroke-width="2" stroke-linecap="round" filter="url(#glow)"/>
+      <!-- Blazing comet head -->
+      <circle cx="662" cy="172" r="11" fill="#61ffca" opacity="0.45" filter="url(#heavyGlow)"/>
+      <circle cx="662" cy="172" r="4.5" fill="#ffffff" filter="url(#glow)"/>
+      <circle cx="696" cy="192" r="3" fill="#ffca85" filter="url(#glow)"/>
+    </g>
+
+    <!-- Drifting Cinematic Anime Clouds -->
+    <g class="cloud-a">
+      <path d="M 540 232 Q 610 186, 700 212 Q 775 168, 865 204 Q 945 178, 1025 218 Q 1110 192, 1220 228 L 1220 286 L 540 286 Z" fill="url(#cloudGrad)"/>
+    </g>
+    <g class="cloud-b">
+      <path d="M 620 264 Q 715 224, 815 248 Q 920 212, 1035 246 Q 1130 222, 1230 256 L 1230 315 L 620 315 Z" fill="url(#cloudGrad)" opacity="0.8"/>
+    </g>
+
+    <!-- Distant Mt. Fuji Silhouette -->
+    <polygon points="620,352 785,228 824,228 995,352" fill="#130a2b" opacity="0.86"/>
+    <!-- Snow cap highlight -->
+    <polygon points="785,228 824,228 846,246 825,241 805,250 786,240 765,246" fill="#f694ff" opacity="0.42"/>
+
+    <!-- Cyberpunk Tokyo Shinjuku Skyline (Right) -->
+    <g fill="#0c071e">
+      <rect x="655" y="294" width="38" height="58"/>
+      <rect x="700" y="264" width="44" height="88"/>
+      <rect x="752" y="280" width="34" height="72"/>
+      <rect x="1040" y="236" width="52" height="116"/>
+      <rect x="1098" y="204" width="48" height="148"/>
+      <rect x="1152" y="252" width="54" height="100"/>
+      <!-- Tokyo Tower spire silhouette in distance -->
+      <polygon points="736,264 741,210 746,264" fill="#150b2e"/>
+      <circle cx="741" cy="208" r="2.2" fill="#ff5e8e" filter="url(#glow)"/>
+    </g>
+
+    <!-- Glowing Cyberpunk Kanji Neon Signs on Buildings -->
+    <g class="neon-flicker-1" filter="url(#glow)">
+      <rect x="1050" y="248" width="22" height="62" rx="3" fill="#1a0b2e" stroke="#61ffca" stroke-width="1.2"/>
+      <text x="1061" y="268" text-anchor="middle" fill="#61ffca" font-size="13" font-weight="800" class="jp">東</text>
+      <text x="1061" y="286" text-anchor="middle" fill="#61ffca" font-size="13" font-weight="800" class="jp">京</text>
+      <text x="1061" y="303" text-anchor="middle" fill="#61ffca" font-size="11" font-weight="800" class="jp">夜</text>
+    </g>
+    <g class="neon-flicker-2" filter="url(#glow)">
+      <rect x="1112" y="218" width="22" height="54" rx="3" fill="#230b2e" stroke="#f694ff" stroke-width="1.2"/>
+      <text x="1123" y="239" text-anchor="middle" fill="#f694ff" font-size="13" font-weight="800" class="jp">未</text>
+      <text x="1123" y="259" text-anchor="middle" fill="#f694ff" font-size="13" font-weight="800" class="jp">来</text>
+    </g>
+    <!-- Tiny city window lights -->
+    <g fill="#ffca85" opacity="0.72">
+      <rect x="708" y="276" width="5" height="3"/>
+      <rect x="720" y="276" width="5" height="3" fill="#61ffca"/>
+      <rect x="708" y="290" width="5" height="3"/>
+      <rect x="728" y="304" width="5" height="3" fill="#f694ff"/>
+      <rect x="1162" y="268" width="6" height="3" fill="#61ffca"/>
+      <rect x="1178" y="284" width="6" height="3"/>
+      <rect x="1162" y="302" width="6" height="3" fill="#f694ff"/>
+    </g>
+
+    <!-- Iconic Glowing Shinto Torii Gate (Center-Right Focal Landmark) -->
+    <g transform="translate(838, 198)">
+      <!-- Top curved Kasagi lintel -->
+      <path d="M 0 10 Q 95 26, 190 10 L 184 24 Q 95 36, 6 24 Z" fill="url(#toriiGrad)" stroke="#ff85b3" stroke-width="1.2" filter="url(#glow)"/>
+      <!-- Secondary Nuki crossbeam -->
+      <rect x="20" y="42" width="150" height="11" rx="2" fill="url(#toriiGrad)"/>
+      <!-- Center tablet (Gakuzuka) -->
+      <rect x="86" y="24" width="18" height="24" rx="2" fill="#1a0926" stroke="#ffca85" stroke-width="1.1"/>
+      <!-- Twin main pillars (Hashira) -->
+      <polygon points="36,24 50,24 44,154 28,154" fill="url(#toriiGrad)"/>
+      <polygon points="140,24 154,24 162,154 146,154" fill="url(#toriiGrad)"/>
+      <!-- Subtle neon mint rim-light along inner pillars -->
+      <line x1="49" y1="26" x2="43" y2="154" stroke="#61ffca" stroke-opacity="0.55" stroke-width="1.2"/>
+      <line x1="141" y1="26" x2="147" y2="154" stroke="#61ffca" stroke-opacity="0.55" stroke-width="1.2"/>
+    </g>
+
+    <!-- Mirror Lake Water Reflection (Bottom 352..420) -->
+    <rect x="0" y="352" width="1200" height="68" fill="url(#waterGrad)"/>
+    <line x1="0" y1="352" x2="1200" y2="352" stroke="url(#edgeRim)" stroke-width="1.6" opacity="0.75"/>
+    <g class="water-shimmer">
+      <line x1="870" y1="364" x2="995" y2="364" stroke="#ff5e8e" stroke-width="2" opacity="0.55" filter="url(#glow)"/>
+      <line x1="890" y1="376" x2="1040" y2="376" stroke="#f694ff" stroke-width="1.8" opacity="0.45"/>
+      <line x1="920" y1="390" x2="1015" y2="390" stroke="#61ffca" stroke-width="1.5" opacity="0.5"/>
+      <line x1="1045" y1="368" x2="1145" y2="368" stroke="#61ffca" stroke-width="1.6" opacity="0.45"/>
+      <line x1="700" y1="374" x2="785" y2="374" stroke="#a277ff" stroke-width="1.4" opacity="0.4"/>
+    </g>
+
+    <!-- Left atmospheric scrim so typography is ultra-legible -->
+    <rect x="0" y="0" width="690" height="420" fill="url(#leftScrim)"/>
+
+    <!-- Falling Glowing Sakura Petals (Full-bleed across entire frame) -->
+    <g filter="url(#glow)">
+      <path class="petal-1" d="M 1090 10 C 1098 2, 1108 10, 1100 19 C 1094 24, 1086 17, 1090 10 Z" fill="#ffb3d9"/>
+      <path class="petal-2" d="M 880 12 C 887 5, 896 12, 889 20 C 884 24, 876 18, 880 12 Z" fill="#f694ff"/>
+      <path class="petal-3" d="M 720 8 C 728 1, 736 9, 729 17 C 724 21, 717 15, 720 8 Z" fill="#ffd1e8"/>
+      <path class="petal-4" d="M 520 14 C 527 7, 535 14, 528 22 C 523 26, 516 20, 520 14 Z" fill="#ffb3d9"/>
+      <path class="petal-5" d="M 980 20 C 988 13, 996 21, 989 29 C 984 33, 976 26, 980 20 Z" fill="#61ffca"/>
+      <path class="petal-6" d="M 340 12 C 347 5, 355 12, 348 20 C 343 24, 336 18, 340 12 Z" fill="#f694ff"/>
+    </g>
+
+    <!-- ==================== LEFT EDITORIAL ANIME TYPOGRAPHY ==================== -->
+    <!-- Japanese / Cyberpunk Live Pill -->
+    <rect x="64" y="48" width="318" height="34" rx="17" fill="#180e30" fill-opacity="0.82" stroke="#f694ff" stroke-opacity="0.45" stroke-width="1"/>
+    <circle class="live-dot" cx="84" cy="65" r="4" fill="#61ffca" filter="url(#glow)"/>
+    <text x="98" y="69.5" fill="#f5e9ff" font-size="11.5" font-weight="700" letter-spacing="1.6" class="jp">東京・深夜コード <tspan fill="#61ffca" class="mono">// AURA ANIME</tspan></text>
+
+    <!-- Metallic Shimmer Hero Name -->
+    <text x="64" y="170" fill="url(#nameAnimeGrad)" font-size="74" font-weight="800" letter-spacing="-2.2" class="sans">Quốc Tuấn.</text>
+    <g clip-path="url(#heroNameClip)">
+      <g class="title-sheen">
+        <polygon points="40,86 140,86 90,192 -10,192" fill="url(#sheenWhite)"/>
+      </g>
+    </g>
+
+    <!-- Japanese + English Subtitle -->
+    <text x="66" y="208" fill="#f2ebff" font-size="20" font-weight="600" letter-spacing="-0.2" class="sans">Creative Developer &amp; Software Craftsman</text>
+    <text x="66" y="232" fill="#f694ff" font-size="12" font-weight="600" letter-spacing="2.4" class="jp">クリエイティブ開発者 · FULLSTACK &amp; AI ENGINEER</text>
+
+    <!-- Positioning quote with neon Sakura-to-Mint bar -->
+    <rect x="66" y="250" width="3.5" height="42" rx="2" fill="url(#cometGrad1)"/>
+    <text x="82" y="267" fill="#beb6d9" font-size="14" font-weight="400" class="sans">Biến ý tưởng phức tạp thành trải nghiệm số mượt mà,</text>
+    <text x="82" y="287" fill="#beb6d9" font-size="14" font-weight="400" class="sans">tốc độ cao, tối giản và mang đậm dấu ấn cá nhân.</text>
+
+    <!-- 3 Neon Glass Pills -->
+    <g transform="translate(64, 316)">
+      <rect x="0" y="0" width="144" height="34" rx="17" fill="#170f2e" fill-opacity="0.78" stroke="#f694ff" stroke-opacity="0.5" stroke-width="1"/>
+      <circle cx="19" cy="17" r="3" fill="#f694ff"/>
+      <text x="31" y="21.5" fill="#efe9ff" font-size="11.8" font-weight="600" class="mono">Web &amp; Mobile</text>
+
+      <rect x="156" y="0" width="142" height="34" rx="17" fill="#170f2e" fill-opacity="0.78" stroke="#61ffca" stroke-opacity="0.5" stroke-width="1"/>
+      <circle cx="175" cy="17" r="3" fill="#61ffca"/>
+      <text x="187" y="21.5" fill="#efe9ff" font-size="11.8" font-weight="600" class="mono">UI / UX Craft</text>
+
+      <rect x="310" y="0" width="144" height="34" rx="17" fill="#170f2e" fill-opacity="0.78" stroke="#ffca85" stroke-opacity="0.5" stroke-width="1"/>
+      <circle cx="329" cy="17" r="3" fill="#ffca85"/>
+      <text x="341" y="21.5" fill="#efe9ff" font-size="11.8" font-weight="600" class="mono">AI &amp; Systems</text>
+    </g>
+
+    <!-- Bottom Japanese atmospheric quote -->
+    <text x="66" y="388" fill="#8b7fb0" font-size="11" letter-spacing="1.8" class="jp">「星屑のようにコードを紡ぐ」 <tspan class="mono" fill="#61ffca" opacity="0.8">— WEAVING CODE LIKE STARDUST</tspan></text>
+
+    <!-- Specular Top & Bottom Rim -->
+    <line x1="0" y1="1" x2="1200" y2="1" stroke="url(#edgeRim)" stroke-width="1.6"/>
+    <line x1="0" y1="419" x2="1200" y2="419" stroke="url(#edgeRim)" stroke-width="1.2" opacity="0.5"/>
+  </g>
+</svg>

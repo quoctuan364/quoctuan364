@@ -1,5 +1,5 @@
 <div align="center">
-  <img width="100%" src="./assets/aura-hero-vision.svg?v=aura8" alt="Quốc Tuấn — VisionOS Liquid-Glass Spatial Hero" />
+  <img width="100%" src="./assets/aura-hero-anime.svg?v=aura9" alt="Quốc Tuấn — Makoto Shinkai x Cyberpunk Tokyo Anime Hero" />
 
   <br /><br />
 
