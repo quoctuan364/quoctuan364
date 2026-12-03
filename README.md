@@ -13,12 +13,6 @@
     <img src="https://komarev.com/ghpvc/?username=quoctuan364&label=VISITORS&color=C084FC&style=for-the-badge&labelColor=0D0B18" alt="Visitors" />
   </p>
 
-  <p>
-    <a href="https://quoctuan364.github.io/quoctuan364/" title="Mở sân chơi tương tác: Trỏ chuột né Bug, Synth Piano, Cyber Snake">
-      <img width="92%" src="./assets/genshin-wish-portal.svg?v=celestial1" alt="Enter Interactive Playground Domain" />
-    </a>
-  </p>
-
   <img width="100%" src="./assets/sakura-rain-stream.svg?v=theme5" alt="Falling Sakura Petals" />
 
   <!-- 2. PIXEL ANIME RONIN RUNNER & SAKURA SANCTUARY -->
