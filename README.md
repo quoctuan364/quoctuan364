@@ -1,6 +1,6 @@
 <div align="center">
   <!-- 1. ANIME HERO & IDENTITY -->
-  <img width="100%" src="./assets/aura-hero-anime.svg?v=aura12" alt="Quốc Tuấn — Makoto Shinkai x Cyberpunk Tokyo Anime Hero" />
+  <img width="100%" src="./assets/aura-hero-raiden-glitch.svg?v=glitch1" alt="Quốc Tuấn — Raiden Shogun Judgment of Euthymia Glitch Hero" />
 
   <img width="100%" src="./assets/sakura-rain-stream.svg?v=aura10" alt="Falling Sakura Petals" />
 
