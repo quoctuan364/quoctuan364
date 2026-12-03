@@ -22,7 +22,7 @@
   <img width="100%" src="./assets/sakura-rain-stream.svg?v=theme5" alt="Falling Sakura Petals" />
 
   <!-- 2. PIXEL ANIME RONIN RUNNER & SAKURA SANCTUARY -->
-  <a href="https://quoctuan364.github.io/quoctuan364/" title="Cyber Tokyo Pixel Ronin — Click to Play Live">
+  <a href="https://quoctuan364.github.io/quoctuan364/" title="Ronova — Shade of Death Full-Width Cinema Spotlight">
     <img width="100%" src="./assets/ronova-solo-cinema.svg?v=ronova1" alt="Ronova — Shade of Death Full-Width Cinema Spotlight" />
   </a>
 
@@ -50,7 +50,11 @@
 
   <br /><br />
 
-  <img width="100%" src="./assets/snake-viper-v2.svg" alt="Aura Cyber-Viper v2.0 Neural Harvester" />
+  <img width="100%" src="./assets/snake-viper-v2.svg?v=electro3" alt="Inazuma Electro-Serpent v3.0 — Contribution Harvester" />
 
-  <img width="100%" src="./assets/sakura-rain-stream.svg?v=theme5" alt="Falling Sakura Petals" />
+  <br /><br />
+
+  <img width="100%" src="./assets/inazuma-vinyl-deck.svg?v=finale1" alt="Inazuma Midnight Coding — Animated Vinyl &amp; Audio Spectrum Deck" />
+
+  <img width="100%" src="./assets/inazuma-footer-wave.svg?v=finale1" alt="Inazuma Eternity — Luxury Animated Footer" />
 </div>

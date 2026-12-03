@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="156" viewBox="0 0 1200 156" role="img" aria-label="Inazuma Eternity — Luxury Animated Footer">
+  <style>
+    .wave-1 { animation: waveSlide1 8s ease-in-out infinite alternate; }
+    .wave-2 { animation: waveSlide2 10.5s ease-in-out infinite alternate; }
+    .wave-3 { animation: waveSlide1 13s ease-in-out infinite alternate; }
+    .star-spin { animation: spinSlow 14s linear infinite; transform-origin: 600px 54px; }
+    .p1 { animation: petalDrift 6.5s linear infinite; }
+    .p2 { animation: petalDrift 7.8s linear -2.2s infinite; }
+    .p3 { animation: petalDrift 5.9s linear -4.1s infinite; }
+    .p4 { animation: petalDrift 7.2s linear -1.0s infinite; }
+
+    .sans { font-family: system-ui, -apple-system, 'Segoe UI', Inter, Roboto, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .jp { font-family: 'Yu Gothic UI', 'Meiryo', system-ui, sans-serif; }
+
+    @keyframes waveSlide1 { 0% { transform: translateX(-28px); } 100% { transform: translateX(28px); } }
+    @keyframes waveSlide2 { 0% { transform: translateX(26px); } 100% { transform: translateX(-26px); } }
+    @keyframes spinSlow { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+    @keyframes petalDrift {
+      0% { transform: translate(35px, -18px) rotate(0deg); opacity: 0; }
+      18% { opacity: 0.92; }
+      82% { opacity: 0.78; }
+      100% { transform: translate(-180px, 168px) rotate(210deg); opacity: 0; }
+    }
+  </style>
+
+  <defs>
+    <clipPath id="footerClip">
+      <rect x="0" y="0" width="1200" height="156" rx="16"/>
+    </clipPath>
+
+    <linearGradient id="fBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#070511" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#110922" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#1a0924" stop-opacity="1"/>
+    </linearGradient>
+
+    <linearGradient id="waveGrad1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.32"/>
+      <stop offset="50%" stop-color="#ff5e7e" stop-opacity="0.36"/>
+      <stop offset="100%" stop-color="#ffca85" stop-opacity="0.30"/>
+    </linearGradient>
+
+    <linearGradient id="waveGrad2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffca85" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#c084fc" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#ff5e7e" stop-opacity="0.26"/>
+    </linearGradient>
+
+    <linearGradient id="lineGold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#c084fc" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#ffca85" stop-opacity="0.85"/>
+      <stop offset="65%" stop-color="#ff5e7e" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#c084fc" stop-opacity="0"/>
+    </linearGradient>
+
+    <filter id="fGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.5" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <g clip-path="url(#footerClip)">
+    <rect x="0" y="0" width="1200" height="156" fill="url(#fBg)"/>
+
+    <!-- 3 Flowing Liquid Silk Waves -->
+    <path class="wave-1" d="M -60 88 Q 240 34, 540 84 T 1260 72 L 1260 166 L -60 166 Z" fill="url(#waveGrad1)"/>
+    <path class="wave-2" d="M -60 104 Q 300 138, 620 82 T 1260 98 L 1260 166 L -60 166 Z" fill="url(#waveGrad2)"/>
+    <path class="wave-3" d="M -60 116 Q 280 76, 600 118 T 1260 106" fill="none" stroke="url(#lineGold)" stroke-width="1.6" filter="url(#fGlow)"/>
+
+    <!-- Falling Sakura Petals -->
+    <g filter="url(#fGlow)">
+      <path class="p1" d="M 220 8 C 226 2, 234 8, 228 16 C 223 20, 217 14, 220 8 Z" fill="#ffb8dc"/>
+      <path class="p2" d="M 520 6 C 526 0, 534 6, 528 14 C 523 18, 517 12, 520 6 Z" fill="#e0aaff"/>
+      <path class="p3" d="M 860 10 C 866 4, 874 10, 868 18 C 863 22, 857 16, 860 10 Z" fill="#ffca85"/>
+      <path class="p4" d="M 1080 8 C 1086 2, 1094 8, 1088 16 C 1083 20, 1077 14, 1080 8 Z" fill="#ffd6ec"/>
+    </g>
+
+    <!-- Center Rotating Primogem Star Crest -->
+    <g class="star-spin" filter="url(#fGlow)">
+      <path d="M 600 40 Q 602.5 51.5, 614 54 Q 602.5 56.5, 600 68 Q 597.5 56.5, 586 54 Q 597.5 51.5, 600 40 Z" fill="#ffe5a3"/>
+    </g>
+
+    <!-- Closing Signature -->
+    <text x="600" y="102" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="800" letter-spacing="3.2" class="mono">THANK YOU FOR VISITING · QUOCTUAN364</text>
+    <text x="600" y="128" text-anchor="middle" fill="#e0aaff" font-size="11.5" font-weight="600" letter-spacing="1.8" class="jp">「稲妻は永遠に輝く」 <tspan class="mono" fill="#ffca85">— BUILT WITH CLEAN CODE &amp; CURIOSITY</tspan></text>
+
+    <line x1="0" y1="155" x2="1200" y2="155" stroke="url(#lineGold)" stroke-width="1.6"/>
+  </g>
+</svg>
