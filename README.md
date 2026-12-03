@@ -23,7 +23,7 @@
 
   <!-- 2. PIXEL ANIME RONIN RUNNER & SAKURA SANCTUARY -->
   <a href="https://quoctuan364.github.io/quoctuan364/" title="Cyber Tokyo Pixel Ronin — Click to Play Live">
-    <img width="100%" src="./assets/raiden-x-ronova.svg?v=cinema4" alt="Raiden Shogun x Ronova — Official Genshin Impact Showcase" />
+    <img width="100%" src="./assets/ronova-solo-cinema.svg?v=ronova1" alt="Ronova — Shade of Death Full-Width Cinema Spotlight" />
   </a>
 
   <br /><br />
