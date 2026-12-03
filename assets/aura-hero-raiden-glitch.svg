@@ -155,7 +155,7 @@
     <linearGradient id="nameGrad" x1="0%" y1="0%" x2="100%" y2="15%">
       <stop offset="0%" stop-color="#ffffff"/>
       <stop offset="38%" stop-color="#e0aaff"/>
-      <stop offset="72%" stop-color="#61ffca"/>
+      <stop offset="72%" stop-color="#e0aaff"/>
       <stop offset="100%" stop-color="#f694ff"/>
     </linearGradient>
 
@@ -168,7 +168,7 @@
     <linearGradient id="electroBeam" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#a277ff" stop-opacity="0"/>
       <stop offset="45%" stop-color="#c084fc" stop-opacity="1"/>
-      <stop offset="75%" stop-color="#61ffca" stop-opacity="1"/>
+      <stop offset="75%" stop-color="#e0aaff" stop-opacity="1"/>
       <stop offset="100%" stop-color="#f694ff" stop-opacity="0"/>
     </linearGradient>
 
@@ -222,7 +222,7 @@
       <polyline class="bolt-a" points="650,0 622,76 654,118 608,215 636,262 592,360" fill="none" stroke="#c084fc" stroke-width="6.5" opacity="0.55" stroke-linecap="round"/>
       <polyline class="bolt-b" points="1068,0 1040,84 1074,132 1028,238 1054,292" fill="none" stroke="#e0aaff" stroke-width="2.4" stroke-linecap="round"/>
       <!-- Neon horizontal glitch scanlines on beat -->
-      <rect class="bolt-a" x="470" y="118" width="710" height="2" fill="#61ffca" opacity="0.8"/>
+      <rect class="bolt-a" x="470" y="118" width="710" height="2" fill="#e0aaff" opacity="0.8"/>
       <rect class="bolt-b" x="520" y="210" width="660" height="2.5" fill="#f694ff" opacity="0.75"/>
     </g>
     <rect class="strobe-flash" x="400" y="0" width="800" height="420" fill="#c084fc"/>
@@ -255,11 +255,11 @@
     <!-- ==================== LEFT EDITORIAL TYPOGRAPHY ==================== -->
     <!-- Electro Status Pill -->
     <rect x="64" y="48" width="328" height="34" rx="17" fill="#140c29" fill-opacity="0.84" stroke="#c084fc" stroke-opacity="0.52" stroke-width="1"/>
-    <circle class="live-dot" cx="84" cy="65" r="4" fill="#61ffca" filter="url(#glow)"/>
-    <text x="98" y="69.5" fill="#f5ebff" font-size="11.2" font-weight="700" letter-spacing="1.5" class="jp">雷電将軍・稲妻 <tspan fill="#61ffca" class="mono">// INAZUMA STORM</tspan></text>
+    <circle class="live-dot" cx="84" cy="65" r="4" fill="#e0aaff" filter="url(#glow)"/>
+    <text x="98" y="69.5" fill="#f5ebff" font-size="11.2" font-weight="700" letter-spacing="1.5" class="jp">雷電将軍・稲妻 <tspan fill="#e0aaff" class="mono">// INAZUMA STORM</tspan></text>
 
     <!-- Hero Name + Glitch Ghost + Metallic Shimmer -->
-    <text class="title-glitch sans" x="64" y="170" fill="#61ffca" font-size="74" font-weight="800" letter-spacing="-2.2">Quốc Tuấn.</text>
+    <text class="title-glitch sans" x="64" y="170" fill="#e0aaff" font-size="74" font-weight="800" letter-spacing="-2.2">Quốc Tuấn.</text>
     <text x="64" y="170" fill="url(#nameGrad)" font-size="74" font-weight="800" letter-spacing="-2.2" class="sans">Quốc Tuấn.</text>
     <g clip-path="url(#nameClip)">
       <g class="title-sheen">
@@ -282,8 +282,8 @@
       <circle cx="19" cy="17" r="3" fill="#c084fc"/>
       <text x="31" y="21.5" fill="#f3eeff" font-size="11.8" font-weight="600" class="mono">Web &amp; Mobile</text>
 
-      <rect x="156" y="0" width="142" height="34" rx="17" fill="#150d2b" fill-opacity="0.82" stroke="#61ffca" stroke-opacity="0.5" stroke-width="1"/>
-      <circle cx="175" cy="17" r="3" fill="#61ffca"/>
+      <rect x="156" y="0" width="142" height="34" rx="17" fill="#150d2b" fill-opacity="0.82" stroke="#e0aaff" stroke-opacity="0.5" stroke-width="1"/>
+      <circle cx="175" cy="17" r="3" fill="#e0aaff"/>
       <text x="187" y="21.5" fill="#f3eeff" font-size="11.8" font-weight="600" class="mono">UI / UX Craft</text>
 
       <rect x="310" y="0" width="144" height="34" rx="17" fill="#150d2b" fill-opacity="0.82" stroke="#ffca85" stroke-opacity="0.5" stroke-width="1"/>

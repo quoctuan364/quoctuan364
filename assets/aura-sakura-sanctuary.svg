@@ -77,13 +77,13 @@
     </radialGradient>
 
     <radialGradient id="mintMist" cx="22%" cy="86%" r="44%">
-      <stop offset="0%" stop-color="#61ffca" stop-opacity="0.16"/>
+      <stop offset="0%" stop-color="#ffca85" stop-opacity="0.16"/>
       <stop offset="100%" stop-color="#080614" stop-opacity="0"/>
     </radialGradient>
 
     <linearGradient id="katanaArc" x1="0" y1="1" x2="1" y2="0">
-      <stop offset="0%" stop-color="#61ffca" stop-opacity="0.1"/>
-      <stop offset="40%" stop-color="#61ffca" stop-opacity="1"/>
+      <stop offset="0%" stop-color="#ffca85" stop-opacity="0.1"/>
+      <stop offset="40%" stop-color="#ffca85" stop-opacity="1"/>
       <stop offset="72%" stop-color="#ffffff" stop-opacity="1"/>
       <stop offset="100%" stop-color="#f694ff" stop-opacity="0.2"/>
     </linearGradient>
@@ -95,7 +95,7 @@
     </linearGradient>
 
     <linearGradient id="rimPink" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#61ffca" stop-opacity="0.2"/>
+      <stop offset="0%" stop-color="#ffca85" stop-opacity="0.2"/>
       <stop offset="50%" stop-color="#ff8ec7" stop-opacity="0.8"/>
       <stop offset="100%" stop-color="#a277ff" stop-opacity="0.3"/>
     </linearGradient>
@@ -167,7 +167,7 @@
     </g>
 
     <!-- Drifting Fireflies -->
-    <g fill="#61ffca" filter="url(#softNeon)">
+    <g fill="#ffca85" filter="url(#softNeon)">
       <circle class="firefly-1" cx="680" cy="245" r="2.6"/>
       <circle class="firefly-2" cx="890" cy="260" r="2.2" fill="#ffca85"/>
       <circle class="firefly-3" cx="1060" cy="220" r="2.5"/>
@@ -183,13 +183,13 @@
       <path class="p-e" d="M 520 14 C 528 7, 537 15, 530 23 C 524 27, 517 20, 520 14 Z" fill="#ffd6ec"/>
       <path class="p-f" d="M 380 18 C 387 11, 395 18, 388 26 C 383 30, 376 24, 380 18 Z" fill="#ff8ec7"/>
       <path class="p-g" d="M 240 16 C 248 9, 256 17, 249 25 C 244 29, 236 22, 240 16 Z" fill="#ffb8dc"/>
-      <path class="p-h" d="M 1030 60 C 1038 52, 1047 60, 1040 69 C 1034 73, 1026 66, 1030 60 Z" fill="#61ffca"/>
+      <path class="p-h" d="M 1030 60 C 1038 52, 1047 60, 1040 69 C 1034 73, 1026 66, 1030 60 Z" fill="#ffca85"/>
     </g>
 
     <!-- ==================== LEFT EDITORIAL ANIME CONTENT ==================== -->
     <g transform="translate(52, 46)">
       <circle class="live-dot" cx="6" cy="0" r="4" fill="#ff8ec7" filter="url(#softNeon)"/>
-      <text x="18" y="4" fill="#ffb8dc" font-size="11.5" font-weight="700" letter-spacing="2" class="jp">桜吹雪 // <tspan class="mono" fill="#61ffca">SAKURA SANCTUARY</tspan></text>
+      <text x="18" y="4" fill="#ffb8dc" font-size="11.5" font-weight="700" letter-spacing="2" class="jp">桜吹雪 // <tspan class="mono" fill="#ffca85">SAKURA SANCTUARY</tspan></text>
     </g>
 
     <text x="52" y="114" fill="#ffffff" font-size="38" font-weight="800" letter-spacing="-0.8" class="sans">Code in Full Bloom.</text>
@@ -197,8 +197,8 @@
 
     <!-- Sleek Translucent Anime Glass Tech Chips -->
     <g transform="translate(52, 174)">
-      <rect x="0" y="0" width="154" height="58" rx="12" fill="#180e30" fill-opacity="0.72" stroke="#61ffca" stroke-opacity="0.4" stroke-width="1"/>
-      <text x="16" y="24" fill="#61ffca" font-size="10" font-weight="700" letter-spacing="1.4" class="mono">WEB FRONTEND</text>
+      <rect x="0" y="0" width="154" height="58" rx="12" fill="#180e30" fill-opacity="0.72" stroke="#ffca85" stroke-opacity="0.4" stroke-width="1"/>
+      <text x="16" y="24" fill="#ffca85" font-size="10" font-weight="700" letter-spacing="1.4" class="mono">WEB FRONTEND</text>
       <text x="16" y="44" fill="#f3eeff" font-size="13.5" font-weight="700" class="sans">React · Next.js</text>
 
       <rect x="168" y="0" width="156" height="58" rx="12" fill="#180e30" fill-opacity="0.72" stroke="#ff8ec7" stroke-opacity="0.45" stroke-width="1"/>
