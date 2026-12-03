@@ -45,7 +45,7 @@
 
   <!-- 4. SINGULARITY & CYBER-VIPER FINALE -->
   <a href="https://quoctuan364.github.io/quoctuan364/" title="Aura Singularity — Click to Launch Interactive Playground">
-    <img width="100%" src="./assets/aura-blackhole-horizon.svg?v=theme5" alt="Aura Singularity — Event Horizon" />
+    <img width="100%" src="./assets/aura-blackhole-horizon.svg?v=imax1" alt="Aura Singularity — Event Horizon" />
   </a>
 
   <br /><br />
