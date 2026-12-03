@@ -15,7 +15,7 @@
 
   <p>
     <a href="https://quoctuan364.github.io/quoctuan364/" title="Mở sân chơi tương tác: Trỏ chuột né Bug, Synth Piano, Cyber Snake">
-      <img width="92%" src="./assets/anime-pixel-dock.svg?v=theme5" alt="Anime Pixel Quest Bar — Launch Interactive Playground" />
+      <img width="92%" src="./assets/genshin-wish-portal.svg?v=celestial1" alt="Enter Interactive Playground Domain" />
     </a>
   </p>
 
@@ -28,7 +28,7 @@
 
   <br /><br />
 
-  <img width="100%" src="./assets/aura-sakura-sanctuary.svg?v=theme5" alt="Sakura Sanctuary — Anime Cyberpunk Night & Tech Stack" />
+  <img width="100%" src="./assets/celestial-astrolabe-stack.svg?v=celestial1" alt="Celestial Astrolabe — Software Engineering Constellation" />
 
   <br /><br />
 
