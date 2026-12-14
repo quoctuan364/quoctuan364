@@ -1,0 +1,607 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Live Peak-Season Booking & 24/7 Concierge Preview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #faf7f2;
+    --surface: #ffffff;
+    --surface-warm: #f3ede2;
+    --ink: #13231d;
+    --ink-muted: #52635c;
+    --evergreen: #184a39;
+    --evergreen-deep: #0f3125;
+    --brass: #b58038;
+    --brass-soft: rgba(181, 128, 56, 0.14);
+    --line: rgba(19, 35, 29, 0.11);
+    --shadow-lg: 0 28px 65px rgba(15, 49, 37, 0.11);
+    --radius-lg: 22px;
+    --radius-md: 14px;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    min-height: 100vh;
+    padding-bottom: 96px;
+    -webkit-font-smoothing: antialiased;
+  }
+  .top-ribbon {
+    background: var(--evergreen-deep);
+    color: #f5efe6;
+    font-size: 12.5px;
+    font-weight: 600;
+    padding: 10px 20px;
+    text-align: center;
+    letter-spacing: 0.02em;
+  }
+  .top-ribbon strong { color: #f3c77e; }
+  .shell {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 28px 24px 40px;
+  }
+  .nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 22px;
+    border-bottom: 1px solid var(--line);
+    margin-bottom: 36px;
+    flex-wrap: wrap;
+    gap: 14px;
+  }
+  .brand-lockup { display: flex; align-items: center; gap: 12px; }
+  .monogram {
+    width: 42px; height: 42px; border-radius: 12px;
+    background: var(--evergreen); color: #f6ead7;
+    font-family: 'Instrument Serif', Georgia, serif;
+    font-size: 24px; display: flex; align-items: center; justify-content: center;
+  }
+  .brand-title { font-weight: 800; font-size: 18px; letter-spacing: -0.02em; }
+  .brand-loc { font-size: 12.5px; color: var(--ink-muted); }
+  .nav-meta { display: flex; align-items: center; gap: 14px; font-size: 13px; font-weight: 600; color: var(--ink-muted); }
+  .live-pill {
+    display: inline-flex; align-items: center; gap: 7px;
+    padding: 6px 13px; border-radius: 999px;
+    background: rgba(24, 74, 57, 0.09); color: var(--evergreen);
+    font-weight: 700; font-size: 12px;
+  }
+  .dot-pulse {
+    width: 8px; height: 8px; border-radius: 50%; background: #16a34a;
+    box-shadow: 0 0 0 4px rgba(22, 163, 74, 0.18);
+  }
+
+  .stage {
+    display: grid;
+    grid-template-columns: 1.08fr 0.92fr;
+    gap: 38px;
+    align-items: start;
+  }
+  @media (max-width: 940px) {
+    .stage { grid-template-columns: 1fr; }
+  }
+
+  .eyebrow {
+    display: inline-block;
+    padding: 5px 13px;
+    border-radius: 999px;
+    background: var(--brass-soft);
+    color: #8c5e1e;
+    font-size: 11.5px;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-bottom: 16px;
+  }
+  h1 {
+    font-family: 'Instrument Serif', Georgia, serif;
+    font-weight: 400;
+    font-size: clamp(38px, 4.6vw, 56px);
+    line-height: 1.06;
+    letter-spacing: -0.015em;
+    color: var(--ink);
+    margin-bottom: 18px;
+  }
+  h1 em { color: var(--evergreen); font-style: italic; }
+  .lede {
+    font-size: 16px;
+    line-height: 1.65;
+    color: var(--ink-muted);
+    margin-bottom: 28px;
+    max-width: 560px;
+  }
+
+  .promo-card {
+    background: linear-gradient(140deg, var(--evergreen-deep) 0%, var(--evergreen) 100%);
+    color: #faf6ef;
+    border-radius: var(--radius-lg);
+    padding: 26px 28px;
+    margin-bottom: 24px;
+    position: relative;
+    overflow: hidden;
+    box-shadow: var(--shadow-lg);
+  }
+  .promo-tag {
+    font-size: 11px; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase;
+    color: #f3c77e; margin-bottom: 8px;
+  }
+  .promo-title {
+    font-family: 'Instrument Serif', Georgia, serif;
+    font-size: 30px; line-height: 1.15; margin-bottom: 8px;
+  }
+  .promo-desc { font-size: 13.5px; color: rgba(250, 246, 239, 0.84); line-height: 1.55; margin-bottom: 18px; }
+  .promo-bar {
+    display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;
+    padding-top: 14px; border-top: 1px solid rgba(255,255,255,0.14); font-size: 12.5px;
+  }
+  .promo-btn {
+    padding: 9px 16px; border-radius: 999px; border: none;
+    background: #f3c77e; color: #1a241e; font-weight: 800; font-size: 12.5px; cursor: pointer;
+  }
+
+  .impact-grid {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px;
+  }
+  .impact-item {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-md);
+    padding: 15px 16px;
+  }
+  .impact-num { font-size: 21px; font-weight: 800; color: var(--evergreen); }
+  .impact-lbl { font-size: 12px; color: var(--ink-muted); margin-top: 3px; line-height: 1.35; }
+
+  /* Interactive Widget Card */
+  .widget {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-lg);
+    overflow: hidden;
+  }
+  .w-head {
+    background: var(--evergreen);
+    color: #fff;
+    padding: 18px 22px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .w-head-title { font-weight: 800; font-size: 15px; }
+  .w-head-sub { font-size: 12px; color: rgba(255,255,255,0.8); margin-top: 2px; }
+  .w-tabs {
+    display: grid; grid-template-columns: 1fr 1fr;
+    background: var(--surface-warm);
+    padding: 5px; gap: 5px;
+  }
+  .w-tab {
+    padding: 9px 12px; border: none; border-radius: 10px;
+    background: transparent; color: var(--ink-muted);
+    font-weight: 700; font-size: 12.5px; cursor: pointer;
+  }
+  .w-tab.active { background: var(--surface); color: var(--ink); box-shadow: 0 2px 8px rgba(0,0,0,0.06); }
+
+  .chat-feed {
+    padding: 18px 20px;
+    height: 270px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+    background: #fcfaf7;
+  }
+  .msg {
+    max-width: 85%;
+    padding: 11px 14px;
+    border-radius: 15px;
+    font-size: 13.5px;
+    line-height: 1.5;
+  }
+  .msg.bot {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    color: var(--ink);
+    align-self: flex-start;
+    border-bottom-left-radius: 4px;
+  }
+  .msg.user {
+    background: var(--evergreen);
+    color: #fff;
+    align-self: flex-end;
+    border-bottom-right-radius: 4px;
+  }
+  .chips {
+    padding: 10px 18px;
+    display: flex; flex-wrap: wrap; gap: 7px;
+    border-top: 1px solid var(--line);
+    background: var(--surface);
+  }
+  .chip {
+    padding: 6px 11px; border-radius: 999px;
+    border: 1px solid rgba(24, 74, 57, 0.25);
+    background: rgba(24, 74, 57, 0.05);
+    color: var(--evergreen); font-size: 12px; font-weight: 700; cursor: pointer;
+  }
+  .chip:hover { background: var(--evergreen); color: #fff; }
+  .chat-input-row {
+    display: flex; gap: 8px; padding: 12px 18px 16px; border-top: 1px solid var(--line);
+  }
+  .chat-input-row input {
+    flex: 1; padding: 10px 13px; border-radius: 10px; border: 1px solid var(--line);
+    font-size: 13.5px; font-family: inherit;
+  }
+  .send-btn {
+    padding: 10px 16px; border-radius: 10px; border: none;
+    background: var(--evergreen); color: #fff; font-weight: 700; font-size: 13px; cursor: pointer;
+  }
+
+  .book-pane { padding: 20px 22px; display: none; }
+  .book-pane.active { display: block; }
+  .chat-pane.hidden { display: none; }
+  .field-lbl { font-size: 11.5px; font-weight: 700; color: var(--ink-muted); text-transform: uppercase; margin-bottom: 7px; display: block; }
+  .slot-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 14px; }
+  .slot {
+    padding: 9px 8px; border-radius: 10px; border: 1px solid var(--line);
+    background: #fcfaf7; text-align: center; font-size: 12.5px; font-weight: 700; cursor: pointer;
+  }
+  .slot.selected { background: var(--evergreen); color: #fff; border-color: var(--evergreen); }
+  .form-input {
+    width: 100%; padding: 10px 12px; border-radius: 10px; border: 1px solid var(--line);
+    font-size: 13.5px; font-family: inherit; margin-bottom: 11px;
+  }
+  .book-submit {
+    width: 100%; padding: 12px; border-radius: 11px; border: none;
+    background: var(--evergreen); color: #fff; font-weight: 800; font-size: 14px; cursor: pointer;
+  }
+  .toast-ok {
+    margin-top: 12px; padding: 12px 14px; border-radius: 11px;
+    background: rgba(22, 163, 74, 0.1); border: 1px solid rgba(22, 163, 74, 0.3);
+    color: #14532d; font-size: 12.5px; line-height: 1.45; display: none;
+  }
+
+  /* Bottom Developer Proposal Dock */
+  .proposal-dock {
+    position: fixed; bottom: 0; left: 0; right: 0;
+    background: rgba(19, 35, 29, 0.96);
+    backdrop-filter: blur(10px);
+    color: #f8fafc;
+    padding: 13px 24px;
+    border-top: 1px solid rgba(243, 199, 126, 0.3);
+    z-index: 50;
+  }
+  .dock-inner {
+    max-width: 1180px; margin: 0 auto;
+    display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap;
+  }
+  .dock-text { font-size: 13px; color: #e2e8f0; }
+  .dock-text strong { color: #f3c77e; }
+  .dock-cta {
+    padding: 10px 20px; border-radius: 999px;
+    background: #f3c77e; color: #13231d;
+    font-weight: 800; font-size: 13px; text-decoration: none; white-space: nowrap;
+  }
+</style>
+</head>
+<body>
+  <div class="top-ribbon" id="topRibbon">
+    Interactive Peak-Season Upgrade Preview tailored for <strong id="ribBiz">Your Practice</strong>
+  </div>
+
+  <div class="shell">
+    <nav class="nav">
+      <div class="brand-lockup">
+        <div class="monogram" id="monogram">G</div>
+        <div>
+          <div class="brand-title" id="navBiz">Groovy Molar</div>
+          <div class="brand-loc" id="navLoc">Austin, Texas</div>
+        </div>
+      </div>
+      <div class="nav-meta">
+        <span id="navPhone"></span>
+        <span class="live-pill"><span class="dot-pulse"></span> <span id="liveBadgeTxt">24/7 Holiday Receptionist Active</span></span>
+      </div>
+    </nav>
+
+    <div class="stage">
+      <div>
+        <div class="eyebrow" id="eyebrow">PEAK-SEASON REVENUE CAPTURE MODULE</div>
+        <h1 id="heroTitle">Turn after-hours holiday visitors into <em>confirmed bookings.</em></h1>
+        <p class="lede" id="heroLede"></p>
+
+        <div class="promo-card">
+          <div class="promo-tag" id="promoTag">YEAR-END PATIENT SPECIAL</div>
+          <div class="promo-title" id="promoTitle">Use Your 2026 Dental Benefits & FSA/HSA Before Dec 31</div>
+          <p class="promo-desc" id="promoDesc"></p>
+          <div class="promo-bar">
+            <span id="promoUrgency">⚡ Limited priority slots remaining before holiday closure</span>
+            <button class="promo-btn" id="promoBtn" onclick="openBookingTab()">Claim Priority Slot →</button>
+          </div>
+        </div>
+
+        <div class="impact-grid">
+          <div class="impact-item">
+            <div class="impact-num">24/7</div>
+            <div class="impact-lbl" id="imp1">Instant answers during holiday & evening closures</div>
+          </div>
+          <div class="impact-item">
+            <div class="impact-num">&lt; 30s</div>
+            <div class="impact-lbl" id="imp2">Mobile appointment & gift voucher capture</div>
+          </div>
+          <div class="impact-item">
+            <div class="impact-num">48 hrs</div>
+            <div class="impact-lbl" id="imp3">Turnkey install on your existing website</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Interactive Right Widget -->
+      <div class="widget">
+        <div class="w-head">
+          <div>
+            <div class="w-head-title" id="wTitle">24/7 Front-Desk Concierge</div>
+            <div class="w-head-sub" id="wSub">Try clicking a question or booking a test slot below</div>
+          </div>
+          <span style="font-size:11.5px;background:rgba(255,255,255,0.16);padding:4px 10px;border-radius:999px;font-weight:700">LIVE DEMO</span>
+        </div>
+
+        <div class="w-tabs">
+          <button class="w-tab active" id="tabChatBtn" onclick="setPane('chat')">💬 Instant AI Concierge</button>
+          <button class="w-tab" id="tabBookBtn" onclick="setPane('book')">📅 Priority Holiday Booking</button>
+        </div>
+
+        <div class="chat-pane" id="chatPane">
+          <div class="chat-feed" id="chatFeed"></div>
+          <div class="chips" id="chipBox"></div>
+          <div class="chat-input-row">
+            <input id="chatInp" placeholder="Ask a question as a customer..." onkeydown="if(event.key==='Enter')sendUserMsg()">
+            <button class="send-btn" id="sendBtn" onclick="sendUserMsg()">Send</button>
+          </div>
+        </div>
+
+        <div class="book-pane" id="bookPane">
+          <label class="field-lbl" id="slotLbl">1. Select Preferred Priority Window</label>
+          <div class="slot-grid" id="slotGrid">
+            <div class="slot selected" onclick="pickSlot(this)">Tomorrow • 9:30 AM</div>
+            <div class="slot" onclick="pickSlot(this)">Tomorrow • 2:00 PM</div>
+            <div class="slot" onclick="pickSlot(this)">Thu • 10:15 AM</div>
+            <div class="slot" onclick="pickSlot(this)">Fri • 1:30 PM</div>
+            <div class="slot" onclick="pickSlot(this)">Sat • 11:00 AM</div>
+            <div class="slot" onclick="pickSlot(this)">Holiday Gift Voucher</div>
+          </div>
+          <label class="field-lbl" id="infoLbl">2. Customer Details (Instant SMS + Email Alert to Owner)</label>
+          <input class="form-input" id="bkName" placeholder="Full Name (e.g. Sarah Jenkins)">
+          <input class="form-input" id="bkPhone" placeholder="Mobile Phone or Email">
+          <input class="form-input" id="bkNote" placeholder="Service / Gift Card / Insurance note (optional)">
+          <button class="book-submit" id="bkBtn" onclick="submitDemoBooking()">Confirm Priority Request →</button>
+          <div class="toast-ok" id="bkToast"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="proposal-dock">
+    <div class="dock-inner">
+      <div class="dock-text" id="dockText"></div>
+      <a class="dock-cta" id="dockCta" href="#">Approve & Install on My Site ($299 Turnkey) →</a>
+    </div>
+  </div>
+
+<script>
+const params = new URLSearchParams(window.location.search);
+const biz = (params.get('name') || 'Groovy Molar').trim();
+const city = (params.get('city') || 'Austin, Texas').trim();
+const niche = (params.get('niche') || 'dentist').trim().toLowerCase();
+const domain = (params.get('domain') || '').trim();
+const phone = (params.get('phone') || '').trim();
+const lang = (params.get('lang') || 'en').trim().toLowerCase();
+
+document.title = `${biz} — Live Holiday Booking & 24/7 Concierge Preview`;
+document.getElementById('ribBiz').textContent = domain ? `${biz} (${domain})` : biz;
+document.getElementById('monogram').textContent = biz.charAt(0).toUpperCase();
+document.getElementById('navBiz').textContent = biz;
+document.getElementById('navLoc').textContent = city;
+if (phone) document.getElementById('navPhone').textContent = `📞 ${phone}`;
+
+const PRESETS_EN = {
+  dentist: {
+    eyebrow: 'YEAR-END DENTAL PATIENT CAPTURE',
+    hero: `Capture every year-end patient visiting <em>${biz}</em> after hours.`,
+    lede: `Every December, patients search ${city} clinics at night to use expiring 2026 dental insurance & FSA/HSA funds or book holiday whitening — and leave if nobody answers immediately.`,
+    pTag: 'DECEMBER INSURANCE & HOLIDAY WHITENING SPECIAL',
+    pTitle: 'Use Your 2026 Dental Benefits & FSA/HSA Before Dec 31',
+    pDesc: `Reserve one of ${biz}’s remaining December priority exam, cleaning, or holiday whitening appointments in 30 seconds — even when our front desk is closed.`,
+    chips: [
+      ['Openings before Dec 31?', `Yes! ${biz} holds dedicated December priority slots so you can use your 2026 dental benefits & FSA/HSA before they reset on Dec 31. Would you like morning or afternoon?`],
+      ['Holiday whitening special?', `We offer an express Holiday Brightening & Exam package this month — also available as a digital Gift Voucher for family! Tap "Priority Holiday Booking" above to reserve.`],
+      ['Do you take my insurance?', `We work with most major PPO dental plans and FSA/HSA cards! Leave your name & carrier in the Priority Booking tab and our coordinator will verify your benefits first thing.`]
+    ]
+  },
+  spa: {
+    eyebrow: 'CHRISTMAS E-GIFT CARD & MEDSPA CONCIERGE',
+    hero: `Turn last-minute holiday shoppers into <em>high-ticket bookings & gift cards.</em>`,
+    lede: `Between Dec 15 and New Year’s, MedSpa & salon visitors browse late at night for instant Christmas E-Gift Cards and pre-holiday glow treatments.`,
+    pTag: 'FESTIVE GLOW & INSTANT E-GIFT VOUCHER',
+    pTitle: 'Christmas E-Gift Cards + Bonus $25 New-Year Treatment Credit',
+    pDesc: `Send a luxury ${biz} digital gift card in 60 seconds or lock in your pre-holiday facial, injectable, or massage session online 24/7.`,
+    chips: [
+      ['Buy Christmas Gift Card?', `You can reserve an instant ${biz} Holiday E-Gift Voucher right here — every $150+ gift card includes a complimentary $25 New-Year bonus credit!`],
+      ['Pre-Christmas openings?', `We have select morning & late-afternoon glow appointments open this week at ${biz}. Tap "Priority Holiday Booking" to lock yours in!`],
+      ['First-time guest offer?', `First-time guests in ${city} receive a complimentary skin/wellness consultation with any holiday booking.`]
+    ]
+  },
+  restaurant: {
+    eyebrow: 'FESTIVE DINING, GROUP PARTIES & GIFT CARDS',
+    hero: `Fill every holiday table & private group inquiry at <em>${biz}.</em>`,
+    lede: `Families and corporate teams in ${city} search after hours for Christmas dinners, New Year’s Eve tables, and instant dining gift cards.`,
+    pTag: 'CHRISTMAS & NEW YEAR’S EVE RESERVATIONS',
+    pTitle: 'Holiday Group Dining, Festive Prix-Fixe & Instant Gift Cards',
+    pDesc: `Request a group holiday table (6–25 guests), reserve New Year’s Eve seating, or grab a ${biz} Holiday Gift Card in seconds.`,
+    chips: [
+      ['Holiday group party (8+ guests)?', `We’d love to host your celebration at ${biz}! Tap "Priority Holiday Booking" with your headcount & preferred evening and our manager will confirm right away.`],
+      ['Christmas / NYE hours?', `We are taking priority reservations for Christmas week & New Year’s Eve! Slots fill quickly — reserve your window in the Booking tab.`],
+      ['Do you sell Gift Cards?', `Yes! Digital & physical ${biz} Holiday Gift Cards are available — select "Holiday Gift Voucher" in the booking tab.`]
+    ]
+  },
+  hotel: {
+    eyebrow: 'DIRECT HOLIDAY BOOKING & 24/7 GUEST CONCIERGE',
+    hero: `Convert browsers into <em>commission-free direct holiday stays.</em>`,
+    lede: `Stop losing 18–25% OTA commission when holiday travelers check ${biz}’s website for Christmas & New Year availability, airport transfers, or festive packages.`,
+    pTag: 'BOOK DIRECT HOLIDAY PERK',
+    pTitle: 'Festive Stay Package — Complimentary Late Checkout & Welcome Upgrade',
+    pDesc: `Book directly with ${biz} for Christmas & New Year dates to unlock best-rate guarantee plus complimentary festive perks.`,
+    chips: [
+      ['Christmas & New Year rooms?', `We still have select direct-booking rooms available for the holiday period at ${biz}! Direct guests receive priority upgrade & late checkout.`],
+      ['Airport pickup / early check-in?', `Yes — our concierge arranges private transfers and priority check-in. Submit your dates in the Booking tab for instant confirmation.`],
+      ['Holiday gift stay voucher?', `We offer flexible 2027 Stay Vouchers — a favorite Christmas gift! Choose "Holiday Gift Voucher" in the booking tab.`]
+    ]
+  }
+};
+
+let cfg;
+if (lang === 'vi') {
+  document.documentElement.lang = 'vi';
+  document.getElementById('liveBadgeTxt').textContent = 'Trợ Lý Trực Lễ & Đặt Lịch 24/7';
+  document.getElementById('wTitle').textContent = `Lễ Tân Trực Tuyến 24/7 — ${biz}`;
+  document.getElementById('wSub').textContent = 'Bấm chọn câu hỏi mẫu hoặc đặt thử 1 lịch hẹn bên dưới';
+  document.getElementById('tabChatBtn').textContent = '💬 Tư Vấn Tự Động 24/7';
+  document.getElementById('tabBookBtn').textContent = '📅 Đặt Lịch / Nhận Ưu Đãi Lễ';
+  document.getElementById('promoBtn').textContent = 'Giữ Suất Ưu Đãi Ngay →';
+  document.getElementById('promoUrgency').textContent = '⚡ Số lượng suất ưu đãi Giáng Sinh & Tết có hạn';
+  document.getElementById('imp1').textContent = 'Trả lời & giữ chân khách ngoài giờ / nghỉ lễ';
+  document.getElementById('imp2').textContent = 'Khách đặt lịch & nhận voucher trên điện thoại trong 30s';
+  document.getElementById('imp3').textContent = 'Gắn hoàn chỉnh lên web hiện tại trong 24–48h';
+  document.getElementById('slotLbl').textContent = '1. Chọn Khung Giờ Hoặc Voucher Mong Muốn';
+  document.getElementById('infoLbl').textContent = '2. Thông Tin Khách (Báo Ngay Về Zalo / Email Chủ Cơ Sở)';
+  document.getElementById('bkName').placeholder = 'Họ và tên khách hàng';
+  document.getElementById('bkPhone').placeholder = 'Số điện thoại / Zalo';
+  document.getElementById('bkNote').placeholder = 'Ghi chú dịch vụ / số người (tùy chọn)';
+  document.getElementById('bkBtn').textContent = 'Xác Nhận Giữ Suất Ưu Đãi →';
+  document.getElementById('chatInp').placeholder = 'Nhập câu hỏi thử nghiệm...';
+  document.getElementById('sendBtn').textContent = 'Gửi';
+  document.getElementById('slotGrid').innerHTML = `
+    <div class="slot selected" onclick="pickSlot(this)">Mai • 09:30</div>
+    <div class="slot" onclick="pickSlot(this)">Mai • 14:30</div>
+    <div class="slot" onclick="pickSlot(this)">Cuối tuần • 10:00</div>
+    <div class="slot" onclick="pickSlot(this)">Tối Giáng Sinh</div>
+    <div class="slot" onclick="pickSlot(this)">Đặt Tiệc Tất Niên</div>
+    <div class="slot" onclick="pickSlot(this)">Nhận Voucher Tết</div>`;
+  cfg = {
+    eyebrow: 'MODULE ĐÓN KHÁCH CAO ĐIỂM GIÁNG SINH & TẾT',
+    hero: `Biến khách ghé web <em>${biz}</em> ngoài giờ thành lịch hẹn thật.`,
+    lede: `Dịp Giáng Sinh, Tất Niên & Tết tại ${city}, hơn 65% khách xem web vào buổi tối — nếu không có khung ưu đãi nổi bật và trợ lý chốt lịch 24/7, khách sẽ thoát sang đối thủ.`,
+    pTag: 'ƯU ĐÃI ĐẶC BIỆT MÙA GIÁNG SINH & ĐÓN TẾT',
+    pTitle: `Đặt Lịch Sớm Tại ${biz} — Tặng Ngay Voucher Ưu Đãi Dịp Lễ`,
+    pDesc: `Giữ chỗ nhanh trong 30 giây để nhận ưu đãi mùa lễ hội và được phục vụ ưu tiên không cần chờ đợi.`,
+    chips: [
+      ['Còn lịch trống dịp Giáng Sinh/Tết không?', `Dạ hiện ${biz} vẫn còn một số khung giờ ưu tiên trong tuần này ạ! Anh/chị bấm qua tab "Đặt Lịch / Nhận Ưu Đãi Lễ" để giữ chỗ trước nhé.`],
+      ['Có ưu đãi hay Voucher cuối năm không?', `Dạ có ạ! Khách đặt lịch trực tiếp trên web ${biz} dịp này được tặng kèm Voucher ưu đãi mùa lễ hội.`],
+      ['Tư vấn nhanh qua Zalo giúp mình', `Dạ anh/chị để lại SĐT/Zalo ở tab Đặt Lịch (chỉ mất 15 giây), lễ tân ${biz} sẽ liên hệ xác nhận ngay lập tức ạ!`]
+    ]
+  };
+} else {
+  const key = niche.includes('spa') || niche.includes('salon') || niche.includes('beauty') ? 'spa'
+            : niche.includes('rest') || niche.includes('cafe') || niche.includes('food') ? 'restaurant'
+            : niche.includes('hotel') || niche.includes('resort') ? 'hotel'
+            : 'dentist';
+  cfg = PRESETS_EN[key];
+}
+
+document.getElementById('eyebrow').textContent = cfg.eyebrow;
+document.getElementById('heroTitle').innerHTML = cfg.hero;
+document.getElementById('heroLede').textContent = cfg.lede;
+document.getElementById('promoTag').textContent = cfg.pTag;
+document.getElementById('promoTitle').textContent = cfg.pTitle;
+document.getElementById('promoDesc').textContent = cfg.pDesc;
+
+const feed = document.getElementById('chatFeed');
+function addMsg(txt, who) {
+  const d = document.createElement('div');
+  d.className = 'msg ' + who;
+  d.textContent = txt;
+  feed.appendChild(d);
+  feed.scrollTop = feed.scrollHeight;
+}
+
+addMsg(
+  lang === 'vi'
+    ? `Xin chào! Mình là Trợ lý Trực lễ 24/7 của ${biz}. Anh/chị muốn kiểm tra lịch trống dịp Giáng Sinh/Tết hay nhận Voucher ưu đãi ạ?`
+    : `Hi there! Welcome to ${biz}. Are you looking to grab a priority December appointment or check our Holiday Special?`,
+  'bot'
+);
+
+const chipBox = document.getElementById('chipBox');
+cfg.chips.forEach(([q, a]) => {
+  const b = document.createElement('button');
+  b.className = 'chip';
+  b.textContent = q;
+  b.onclick = () => {
+    addMsg(q, 'user');
+    setTimeout(() => addMsg(a, 'bot'), 280);
+  };
+  chipBox.appendChild(b);
+});
+
+function sendUserMsg() {
+  const inp = document.getElementById('chatInp');
+  const v = inp.value.trim();
+  if (!v) return;
+  inp.value = '';
+  addMsg(v, 'user');
+  setTimeout(() => {
+    addMsg(
+      lang === 'vi'
+        ? `Cảm ơn anh/chị đã quan tâm ${biz}! Anh/chị bấm sang tab "📅 Đặt Lịch / Nhận Ưu Đãi Lễ" để giữ khung giờ đẹp nhất, đội ngũ sẽ gọi xác nhận ngay ạ.`
+        : `Thanks for reaching out to ${biz}! We can definitely help with that — tap "📅 Priority Holiday Booking" above to pick your preferred time and our team will confirm right away.`,
+      'bot'
+    );
+  }, 320);
+}
+
+function setPane(which) {
+  const isChat = which === 'chat';
+  document.getElementById('tabChatBtn').classList.toggle('active', isChat);
+  document.getElementById('tabBookBtn').classList.toggle('active', !isChat);
+  document.getElementById('chatPane').classList.toggle('hidden', !isChat);
+  document.getElementById('bookPane').classList.toggle('active', !isChat);
+}
+function openBookingTab() { setPane('book'); }
+
+function pickSlot(el) {
+  document.querySelectorAll('.slot').forEach(s => s.classList.remove('selected'));
+  el.classList.add('selected');
+}
+
+function submitDemoBooking() {
+  const name = document.getElementById('bkName').value.trim() || (lang === 'vi' ? 'Khách hàng mẫu' : 'Sarah Jenkins');
+  const contact = document.getElementById('bkPhone').value.trim() || (lang === 'vi' ? '0909 xxx xxx' : '(512) 555-0194');
+  const slot = (document.querySelector('.slot.selected') || {}).textContent || 'Priority Slot';
+  const toast = document.getElementById('bkToast');
+  toast.style.display = 'block';
+  toast.innerHTML = lang === 'vi'
+    ? `<strong>✅ Đã mô phỏng chốt khách thành công!</strong><br>Ngay ngoài đời thật, chủ <strong>${biz}</strong> sẽ nhận được tin nhắn thông báo tức thì: <em>"${name} (${contact}) vừa đặt [${slot}]"</em>.`
+    : `<strong>✅ Live Lead Capture Simulated!</strong><br>On your live site, <strong>${biz}</strong> immediately receives an email/SMS alert: <em>"${name} (${contact}) requested [${slot}]"</em>.`;
+}
+
+// Bottom Proposal Bar
+const dockText = document.getElementById('dockText');
+const dockCta = document.getElementById('dockCta');
+const siteLabel = domain || biz;
+if (lang === 'vi') {
+  dockText.innerHTML = `Bản dùng thử dựng riêng cho <strong>${siteLabel}</strong> bởi <strong>Quốc Tuấn</strong> • Gắn trọn gói lên web trong <strong>24h</strong> (chỉ thanh toán sau khi nghiệm thu chạy thật).`;
+  dockCta.textContent = 'Nhận Gắn Lên Web Ngay (2.500.000đ Trọn Gói) →';
+  dockCta.href = `mailto:tuanisme362004@gmail.com?subject=${encodeURIComponent('Đăng ký gắn Bộ Đón Khách Lễ/Tết 24/7 cho ' + biz)}&body=${encodeURIComponent('Chào Tuấn,\n\nMình đã xem bản demo cho ' + siteLabel + ' và muốn gắn lên website của bên mình. Liên hệ hỗ trợ mình nhé!')}`;
+} else {
+  dockText.innerHTML = `Custom live preview built for <strong>${siteLabel}</strong> by <strong>Quốc Tuấn</strong> • Turnkey 24–48h install on your existing site (<strong>$299 one-time</strong>, $0 monthly lock-in, pay after live setup).`;
+  dockCta.textContent = 'Install This on My Site ($299 Turnkey) →';
+  dockCta.href = `mailto:tuanisme362004@gmail.com?subject=${encodeURIComponent('Install Holiday Booking & 24/7 Concierge on ' + siteLabel)}&body=${encodeURIComponent('Hi Tuấn,\n\nI checked out the custom preview for ' + biz + ' (' + siteLabel + ') and would like to get this installed on our site. Let me know the next step!')}`;
+}
+</script>
+</body>
+</html>
